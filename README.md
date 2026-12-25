@@ -9,4 +9,4 @@ Engineering maths lessons, moving tools and a small MATLAB simulator, in Arabic 
 - `node tests/look.mjs <folder>` opens every page in a hidden browser (needs puppeteer-core; set `PPTR` and `BROWSER`).
 - `editor/` is the desktop editor (Rust and Tauri).
 
-Every push to `main` is built and published by `.github/workflows/site.yml`.
+`main` holds the source and `gh-pages` holds the finished website that GitHub Pages serves. The desktop editor updates both. Without it: `node build.mjs`, then commit `dist/` to `gh-pages` (`sh publish.sh` does this).
