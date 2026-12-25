@@ -1,9 +1,9 @@
-// node tests/look.mjs <screenshots folder>   Opens every page in a hidden browser: errors, overflow, small checks of the moving parts.
+// node tests/look.mjs <screenshots folder> [live address]   Opens every page in a hidden browser: errors, overflow, small checks of the moving parts.
 import http from 'http';import fs from 'fs';import path from 'path';import {createRequire} from 'module';
 const out=process.argv[2],pp=createRequire(process.env.PPTR||import.meta.url)('puppeteer-core');
 const ty={html:'text/html',css:'text/css',js:'text/javascript',mjs:'text/javascript',svg:'image/svg+xml',webp:'image/webp',woff2:'font/woff2',json:'application/json'};
 const srv=http.createServer((q,r)=>{let f=path.join('dist',decodeURIComponent(q.url.split('?')[0]));if(fs.existsSync(f)&&fs.statSync(f).isDirectory())f+='/index.html';if(!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':ty[f.split('.').pop()]||'application/octet-stream'});r.end(fs.readFileSync(f))}).listen(0);
-const base=`http://127.0.0.1:${srv.address().port}/`,B=await pp.launch({executablePath:process.env.BROWSER,headless:'new'});
+const base=process.argv[3]||`http://127.0.0.1:${srv.address().port}/`,B=await pp.launch({executablePath:process.env.BROWSER,headless:'new'});
 const all=fs.readdirSync('dist',{recursive:true}).map(String).filter(f=>f.endsWith('index.html')).map(f=>f.replace(/\\/g,'/').replace(/index\.html$/,''));const bad=[];
 const shots=new Set(['','en/','lessons/','lessons/m1_3/','tools/','tools/matlab/','tools/derivative/','tools/hill/','tools/bases/','notes/','notes/eigenvectors/','library/','about/','review/','work-nafisa/','beyond/','en/tools/rsa/','tools/roots/','tools/log2/']);
 const jobs=[[1440,900],[390,844]].flatMap(v=>all.map(u=>[v,u]));
@@ -13,7 +13,7 @@ await Promise.all([0,1,2,3].map(async()=>{const p=await B.newPage();let cur='';p
   if(shots.has(u)){await new Promise(r=>setTimeout(r,250));await p.screenshot({path:`${out}/${w}_${u.replace(/\//g,'_')||'home'}.png`,fullPage:true})}}}));
 // moving parts
 const p=await B.newPage();const no=(n,c)=>{if(!c)bad.push(['check',n])};await p.setViewport({width:1440,height:900});const go=u=>p.goto(base+u,{waitUntil:'load'}).then(()=>new Promise(r=>setTimeout(r,250)));const tx=s=>p.$eval(s,e=>e.textContent);
-await go('');const a=await tx('[data-h=d]');await p.mouse.move(700,420);await p.mouse.down();await p.mouse.move(900,430);await p.mouse.up();no('hero point drags',a!=await tx('[data-h=d]'));await p.click('[data-fill]');await new Promise(r=>setTimeout(r,1900));no('boxes fill to 60',await tx('[data-bn]')=='60');
+await go('');const a=await tx('[data-h=d]');await p.mouse.move(700,420);await p.mouse.down();await p.mouse.move(900,430);await p.mouse.up();no('hero point drags',a!=await tx('[data-h=d]'));for(const[x,y]of[[1000,150],[1000,260],[400,300]]){await p.mouse.move(x,y);await p.mouse.down();await p.mouse.move(500,480,{steps:8});await p.mouse.move(900,700,{steps:4});no('dragging in the hero selects no text',await p.evaluate(()=>getSelection().toString())=='');await p.mouse.up()}await p.click('[data-fill]');await new Promise(r=>setTimeout(r,1900));no('boxes fill to 60',await tx('[data-bn]')=='60');
 await go('tools/derivative/');await p.$eval('[name=x]',e=>{e.value=0;e.dispatchEvent(new Event('input',{bubbles:true}))});no('slider moves the cat',(await tx('.big')).includes('−0.9'));await p.$eval('[name=f]',e=>{e.value='x^^2';e.dispatchEvent(new Event('input',{bubbles:true}))});no('bad function explained',(await tx('.ans p')).length>10&&await p.$('.tool.bad'));
 await go('tools/bases/');await p.click('[data-set]');no('box click changes the number',(await tx('.big')).startsWith('5 ='));
 await go('tools/hill/');await p.$$eval('[name=f-hill-size]',e=>e[1].click());no('3x3 key',(await tx('.big')).length>8);
