@@ -1,0 +1,588 @@
+{
+ "groups": [
+  {
+   "ar": "تفاضل ورسم",
+   "en": "Calculus and plots"
+  },
+  {
+   "ar": "جبر وأعداد",
+   "en": "Algebra and numbers"
+  },
+  {
+   "ar": "فيزيا",
+   "en": "Physics"
+  },
+  {
+   "ar": "تشفير وتعلم آلة",
+   "en": "Ciphers and machine learning"
+  }
+ ],
+ "tools": [
+  {
+   "id": "derivative",
+   "group": 0,
+   "title": {
+    "ar": "القطة على المنحنى",
+    "en": "The cat on the curve"
+   },
+   "sub": {
+    "ar": "حرّك نفيسة. ميلان ضهرها هو المشتقة.",
+    "en": "Move Nafisa. The tilt of her back is the derivative."
+   },
+   "why": {
+    "ar": "المشتقة سؤال واحد: لو واقف هنا بالظبط، الأرض مايلة قد إيه؟ عند القمة والقاع نفيسة واقفة عِدل، يعني المشتقة صفر.",
+    "en": "The derivative asks one question: standing exactly here, how steep is the ground? At a peak or a valley Nafisa stands level, so it is zero."
+   },
+   "eq": "f'(x_0) = \\lim_{\\Delta x \\to 0} \\frac{f(x_0+\\Delta x) - f(x_0)}{\\Delta x}",
+   "labels": {
+    "f": {
+     "ar": "الدالة $f(x)$",
+     "en": "Function $f(x)$"
+    },
+    "x": {
+     "ar": "مكان نفيسة $x_0$",
+     "en": "Nafisa’s place $x_0$"
+    },
+    "dx": {
+     "ar": "المسافة $\\Delta x$",
+     "en": "Distance $\\Delta x$"
+    },
+    "go": {
+     "ar": "قرّب Δx من الصفر",
+     "en": "Take Δx towards zero"
+    }
+   }
+  },
+  {
+   "id": "integral",
+   "group": 0,
+   "title": {
+    "ar": "التكامل صناديق",
+    "en": "The integral is boxes"
+   },
+   "sub": {
+    "ar": "املا المساحة بصناديق. كل ما تصغر، الفراغ يقل.",
+    "en": "Fill the area with boxes. The smaller they get, the less you miss."
+   },
+   "why": {
+    "ar": "كل صندوق عرضه Δx وطوله قيمة الدالة. اجمعهم تاخد المساحة تقريبا، ولما العدد يروح لما لا نهاية التقريب يبقى هو التكامل.",
+    "en": "Each box is Δx wide and as tall as the function. Their sum is close to the area, and as the count goes to infinity it becomes the integral."
+   },
+   "eq": "\\int_a^b f(x)\\,dx \\approx \\sum f(x_i)\\,\\Delta x",
+   "labels": {
+    "f": {
+     "ar": "الدالة $f(x)$",
+     "en": "Function $f(x)$"
+    },
+    "a": {
+     "ar": "من $a$",
+     "en": "From $a$"
+    },
+    "b": {
+     "ar": "إلى $b$",
+     "en": "To $b$"
+    },
+    "n": {
+     "ar": "عدد الصناديق $n$",
+     "en": "Boxes $n$"
+    },
+    "m": {
+     "ar": "ارتفاع الصندوق من",
+     "en": "Box height from"
+    },
+    "go": {
+     "ar": "زوّد لحد 60",
+     "en": "Go up to 60"
+    }
+   }
+  },
+  {
+   "id": "plotter",
+   "group": 0,
+   "title": {
+    "ar": "راسم الدوال",
+    "en": "Function plotter"
+   },
+   "sub": {
+    "ar": "محور x بيتقسم بـ π لوحده لما الدالة تكون مثلثية.",
+    "en": "The x axis counts in π by itself for trig functions."
+   },
+   "why": {
+    "ar": "الدالة شكل قبل ما تكون معادلة. ارسمها الأول، واسأل: بتقطع فين؟ أعلى نقطة فين؟ بتكرر نفسها كل قد إيه؟",
+    "en": "A function is a shape before it is an equation. Plot it, then ask: where does it cross, where is its peak, how often does it repeat?"
+   },
+   "eq": "\\sin x = \\cos x \\Rightarrow x = \\tfrac{\\pi}{4} + k\\pi",
+   "labels": {
+    "mode": {
+     "ar": "النوع",
+     "en": "Type"
+    },
+    "f": {
+     "ar": "$f(x)$ أو $r(\\theta)$ أو $x(t)$",
+     "en": "$f(x)$, $r(\\theta)$ or $x(t)$"
+    },
+    "g": {
+     "ar": "$g(x)$ أو $y(t)$",
+     "en": "$g(x)$ or $y(t)$"
+    },
+    "a": {
+     "ar": "من",
+     "en": "From"
+    },
+    "b": {
+     "ar": "إلى",
+     "en": "To"
+    }
+   }
+  },
+  {
+   "id": "fourier",
+   "group": 0,
+   "title": {
+    "ar": "موجة من موجات",
+    "en": "A wave made of waves"
+   },
+   "sub": {
+    "ar": "اجمع موجات ناعمة لحد ما يطلع مربع.",
+    "en": "Add smooth waves until a square appears."
+   },
+   "why": {
+    "ar": "أي إشارة دورية ممكن تتفك لموجات جيب. لاحظ الشوشة عند الحواف: مش بتختفي مهما زودت $N$، واسمها ظاهرة جيبس.",
+    "en": "Any periodic signal splits into sine waves. Watch the ripple at the edges: it never leaves, however large $N$ gets. That is the Gibbs effect."
+   },
+   "eq": "f(x) = \\frac{4}{\\pi} \\sum_{k\\,odd} \\frac{\\sin kx}{k}",
+   "labels": {
+    "wave": {
+     "ar": "الموجة",
+     "en": "Wave"
+    },
+    "n": {
+     "ar": "عدد الموجات $N$",
+     "en": "Waves $N$"
+    },
+    "go": {
+     "ar": "ضيف موجة",
+     "en": "Add a wave"
+    }
+   }
+  },
+  {
+   "id": "log2",
+   "group": 1,
+   "title": {
+    "ar": "كام مرة تقسم على 2؟",
+    "en": "How many times can you halve it?"
+   },
+   "sub": {
+    "ar": "اللوغاريتم للأساس 2 بيعد مرات القسمة.",
+    "en": "The base 2 logarithm counts halvings."
+   },
+   "why": {
+    "ar": "عشان كده البحث في كشف مترتب فيه مليون اسم بياخد حوالي 20 خطوة بس: كل خطوة بترمي نص الكشف.",
+    "en": "That is why searching a sorted list of a million names takes about 20 steps: each step throws half away."
+   },
+   "eq": "\\log_2 n = k \\iff 2^k = n",
+   "labels": {
+    "n": {
+     "ar": "العدد",
+     "en": "Number"
+    }
+   }
+  },
+  {
+   "id": "roots",
+   "group": 1,
+   "title": {
+    "ar": "الجذور مساحات وحجوم",
+    "en": "Roots are areas and volumes"
+   },
+   "sub": {
+    "ar": "الجذر التربيعي ضلع سجادة. التكعيبي ضلع صندوق.",
+    "en": "A square root is the side of a rug. A cube root is the side of a box."
+   },
+   "why": {
+    "ar": "الجذر بيرجع خطوة: عندك المساحة، وعايز تعرف الضلع اللي عملها.",
+    "en": "A root goes back one step: you have the area and want the side that made it."
+   },
+   "eq": "\\sqrt{a^2} = a, \\quad a \\ge 0",
+   "labels": {
+    "k": {
+     "ar": "النوع",
+     "en": "Type"
+    },
+    "v": {
+     "ar": "المساحة أو الحجم",
+     "en": "Area or volume"
+    }
+   }
+  },
+  {
+   "id": "percent",
+   "group": 1,
+   "title": {
+    "ar": "التغير في المية",
+    "en": "Percent change"
+   },
+   "sub": {
+    "ar": "زاد كام في المية بالنسبة للي كان عليه؟",
+    "en": "How much did it grow compared with what it was?"
+   },
+   "why": {
+    "ar": "المقام هو القيمة القديمة دايما. لما الأصل يتغير، نفس الفرق بيبقى نسبة تانية.",
+    "en": "The old value is always underneath. When the base changes, the same difference is a different percentage."
+   },
+   "eq": "\\frac{new - old}{old} \\times 100",
+   "labels": {
+    "a": {
+     "ar": "قبل",
+     "en": "Before"
+    },
+    "b": {
+     "ar": "بعد",
+     "en": "After"
+    }
+   }
+  },
+  {
+   "id": "bases",
+   "group": 1,
+   "title": {
+    "ar": "العدد في صناديق",
+    "en": "A number in boxes"
+   },
+   "sub": {
+    "ar": "صندوق فيه قطة يعني 1. صندوق فاضي يعني 0. اضغط على أي صندوق.",
+    "en": "A box with a cat is 1. An empty box is 0. Press any box."
+   },
+   "why": {
+    "ar": "كل خانة ضعف اللي على يمينها. العدد هو مجموع الصناديق اللي مليانة.",
+    "en": "Each place is worth twice the one to its right. The number is the sum of the full boxes."
+   },
+   "eq": "1101_2 = 8 + 4 + 1 = 13",
+   "labels": {
+    "n": {
+     "ar": "عشري",
+     "en": "Decimal"
+    }
+   }
+  },
+  {
+   "id": "speed",
+   "group": 2,
+   "title": {
+    "ar": "السرعة والمسافة والزمن",
+    "en": "Speed, distance, time"
+   },
+   "sub": {
+    "ar": "اكتب اتنين، والتالت يطلع.",
+    "en": "Give two, get the third."
+   },
+   "why": {
+    "ar": "السرعة ميل خط المسافة مع الزمن. يعني دي أول مشتقة شفتها في حياتك.",
+    "en": "Speed is the slope of distance against time. It is the first derivative you ever met."
+   },
+   "eq": "v = \\frac{d}{t}",
+   "labels": {
+    "s": {
+     "ar": "احسب",
+     "en": "Find"
+    },
+    "v": {
+     "ar": "السرعة (m/s)",
+     "en": "Speed (m/s)"
+    },
+    "d": {
+     "ar": "المسافة (m)",
+     "en": "Distance (m)"
+    },
+    "t": {
+     "ar": "الزمن (s)",
+     "en": "Time (s)"
+    }
+   }
+  },
+  {
+   "id": "acceleration",
+   "group": 2,
+   "title": {
+    "ar": "العجلة",
+    "en": "Acceleration"
+   },
+   "sub": {
+    "ar": "نفس الزمن، ومسافة مختلفة كل مرة.",
+    "en": "Equal times, a different distance each time."
+   },
+   "why": {
+    "ar": "العجلة هي المشتقة التانية للمسافة. من السكون المسافة $\\frac{1}{2}at^2$.",
+    "en": "Acceleration is the second derivative of distance. From rest the distance is $\\frac{1}{2}at^2$."
+   },
+   "eq": "a = \\frac{v - v_0}{t}",
+   "labels": {
+    "u": {
+     "ar": "السرعة في الأول (m/s)",
+     "en": "Starting speed (m/s)"
+    },
+    "v": {
+     "ar": "السرعة في الآخر (m/s)",
+     "en": "Final speed (m/s)"
+    },
+    "t": {
+     "ar": "الزمن (s)",
+     "en": "Time (s)"
+    }
+   }
+  },
+  {
+   "id": "force",
+   "group": 2,
+   "title": {
+    "ar": "القوة والكتلة والعجلة",
+    "en": "Force, mass, acceleration"
+   },
+   "sub": {
+    "ar": "زقّ الصندوق وشوف هيتسارع قد إيه.",
+    "en": "Push the box and see how fast it speeds up."
+   },
+   "why": {
+    "ar": "نفس الزقة على كتلة ضعف تدي نص العجلة. دي محصلة القوة: الاحتكاك محتاج زقة زيادة.",
+    "en": "The same push on twice the mass gives half the acceleration. This is the net force: friction needs an extra push."
+   },
+   "eq": "\\Sigma F = m a",
+   "labels": {
+    "s": {
+     "ar": "احسب",
+     "en": "Find"
+    },
+    "f": {
+     "ar": "القوة (N)",
+     "en": "Force (N)"
+    },
+    "m": {
+     "ar": "الكتلة (kg)",
+     "en": "Mass (kg)"
+    },
+    "a": {
+     "ar": "العجلة (m/s²)",
+     "en": "Acceleration (m/s²)"
+    }
+   }
+  },
+  {
+   "id": "wavelength",
+   "group": 2,
+   "title": {
+    "ar": "طول الموجة",
+    "en": "Wavelength"
+   },
+   "sub": {
+    "ar": "المسافة بين قمة والقمة اللي بعدها.",
+    "en": "The distance from one crest to the next."
+   },
+   "why": {
+    "ar": "في الثانية الموجة بتمشي مسافة $v$ وبتعمل $f$ هزة، فكل هزة نصيبها $v/f$.",
+    "en": "Each second the wave travels $v$ and makes $f$ cycles, so each cycle gets $v/f$."
+   },
+   "eq": "\\lambda = \\frac{v}{f}",
+   "labels": {
+    "v": {
+     "ar": "سرعة الموجة (m/s)",
+     "en": "Wave speed (m/s)"
+    },
+    "f": {
+     "ar": "التردد (Hz)",
+     "en": "Frequency (Hz)"
+    }
+   }
+  },
+  {
+   "id": "period",
+   "group": 2,
+   "title": {
+    "ar": "التردد والزمن الدوري",
+    "en": "Frequency and period"
+   },
+   "sub": {
+    "ar": "البندول بيروح وييجي كام مرة في الثانية؟",
+    "en": "How many times does it swing each second?"
+   },
+   "why": {
+    "ar": "التردد بيعد الهزات في الثانية، والزمن الدوري بيعد الثواني في الهزة. كل واحد مقلوب التاني.",
+    "en": "Frequency counts swings per second, period counts seconds per swing. Each is one over the other."
+   },
+   "eq": "T = \\frac{1}{f}",
+   "labels": {
+    "s": {
+     "ar": "عندي",
+     "en": "I have"
+    },
+    "x": {
+     "ar": "القيمة",
+     "en": "Value"
+    }
+   }
+  },
+  {
+   "id": "temperature",
+   "group": 2,
+   "title": {
+    "ar": "درجات الحرارة",
+    "en": "Temperature scales"
+   },
+   "sub": {
+    "ar": "مسطرتين على نفس الترمومتر.",
+    "en": "Two rulers on one thermometer."
+   },
+   "why": {
+    "ar": "التحويل دالة خطية: ميل $9/5$ وجزء مقطوع 32. ارسمها في راسم الدوال.",
+    "en": "The conversion is a straight line: slope $9/5$, intercept 32. Try it in the plotter."
+   },
+   "eq": "F = \\tfrac{9}{5} C + 32",
+   "labels": {
+    "u": {
+     "ar": "الوحدة",
+     "en": "Unit"
+    },
+    "x": {
+     "ar": "الدرجة",
+     "en": "Reading"
+    }
+   }
+  },
+  {
+   "id": "hill",
+   "group": 3,
+   "title": {
+    "ar": "شفرة هيل",
+    "en": "Hill cipher"
+   },
+   "sub": {
+    "ar": "المصفوفة مفتاح، والكلمة متجه.",
+    "en": "The matrix is a key, the word is a vector."
+   },
+   "why": {
+    "ar": "هنا بتشوف ليه المحدد مهم: لو مالوش معكوس بباقي 26، الرسالة راحت ومش راجعة. دي شفرة للتعلم مش للأسرار.",
+    "en": "This is why determinants matter: with no inverse modulo 26, the message is gone. A cipher for learning, not for secrets."
+   },
+   "eq": "C = K P \\pmod{26}",
+   "labels": {
+    "size": {
+     "ar": "حجم المفتاح",
+     "en": "Key size"
+    },
+    "mode": {
+     "ar": "العملية",
+     "en": "Action"
+    },
+    "w": {
+     "ar": "الكلمة (إنجليزي)",
+     "en": "Word (A to Z)"
+    },
+    "k": {
+     "ar": "المفتاح",
+     "en": "Key"
+    }
+   }
+  },
+  {
+   "id": "affine",
+   "group": 3,
+   "title": {
+    "ar": "شفرة أفين",
+    "en": "Affine cipher"
+   },
+   "sub": {
+    "ar": "خط مستقيم ملفوف على ساعة من 26 حرف.",
+    "en": "A straight line wrapped around a 26 letter clock."
+   },
+   "why": {
+    "ar": "نفس $y = ax + b$ اللي عارفها من المدرسة، بس على ساعة. وعشان نرجع لازم $a$ مايشتركش مع 26 في عامل.",
+    "en": "The $y = ax + b$ you know from school, on a clock. To go back, $a$ must share no factor with 26."
+   },
+   "eq": "E(x) = (a x + b) \\bmod 26",
+   "labels": {
+    "mode": {
+     "ar": "العملية",
+     "en": "Action"
+    },
+    "w": {
+     "ar": "الكلمة (إنجليزي)",
+     "en": "Word (A to Z)"
+    },
+    "a": {
+     "ar": "الضرب $a$",
+     "en": "Multiply $a$"
+    },
+    "b": {
+     "ar": "الجمع $b$",
+     "en": "Add $b$"
+    }
+   }
+  },
+  {
+   "id": "rsa",
+   "group": 3,
+   "title": {
+    "ar": "RSA بأرقام صغيرة",
+    "en": "RSA with small numbers"
+   },
+   "sub": {
+    "ar": "أي حد يقفل الصندوق، واحد بس يفتحه.",
+    "en": "Anyone can lock the box, only one can open it."
+   },
+   "why": {
+    "ar": "الأرقام هنا صغيرة عشان تتابعها بإيدك. في الحقيقة $n$ بيبقى أكتر من 600 رقم.",
+    "en": "The numbers are small so you can follow by hand. In real use $n$ has more than 600 digits."
+   },
+   "eq": "c = m^e \\bmod n, \\quad m = c^d \\bmod n",
+   "labels": {
+    "p": {
+     "ar": "الأعداد الأولية",
+     "en": "Primes"
+    },
+    "m": {
+     "ar": "الرسالة $m$ (رقم)",
+     "en": "Message $m$ (a number)"
+    }
+   }
+  },
+  {
+   "id": "gradient",
+   "group": 3,
+   "title": {
+    "ar": "الكورة نازلة",
+    "en": "The ball rolls down"
+   },
+   "sub": {
+    "ar": "الانحدار التدريجي: خطوة عكس الميل، وكرر.",
+    "en": "Gradient descent: step against the slope, repeat."
+   },
+   "why": {
+    "ar": "كده النموذج بيتعلم: الميل بيقول أنهي اتجاه بيزود الغلط، فإحنا بنمشي عكسه.",
+    "en": "This is how a model learns: the slope says which way the error grows, so we walk the other way."
+   },
+   "eq": "\\theta \\leftarrow \\theta - \\eta\\, J'(\\theta), \\quad J = \\theta^2",
+   "labels": {
+    "e": {
+     "ar": "حجم الخطوة $\\eta$",
+     "en": "Step size $\\eta$"
+    },
+    "x": {
+     "ar": "البداية $\\theta_0$",
+     "en": "Start $\\theta_0$"
+    },
+    "k": {
+     "ar": "عدد الخطوات",
+     "en": "Steps"
+    },
+    "go": {
+     "ar": "خطوة واحدة",
+     "en": "One step"
+    },
+    "all": {
+     "ar": "شغّل لحد القاع",
+     "en": "Run to the bottom"
+    }
+   }
+  }
+ ]
+}

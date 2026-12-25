@@ -1,0 +1,60 @@
+{
+ "presets": [
+  {
+   "id": "plot2d",
+   "label": {
+    "ar": "رسم 2D و Subplots",
+    "en": "2D Plots & Subplots"
+   },
+   "code": "% Interactive 2D Plot: Edit & press Run (Ctrl+Enter)\nx = linspace(0, 2*pi, 200);\ny1 = sin(x);\ny2 = cos(x);\ny3 = exp(-0.3*x) .* sin(3*x);\n\nsubplot(2, 1, 1);\nplot(x, y1, 'b-', x, y2, 'r--', 'LineWidth', 2);\ngrid on;\ntitle('Sine & Cosine Waves');\nxlabel('x (rad)'); ylabel('Amplitude');\nlegend('sin(x)', 'cos(x)');\n\nsubplot(2, 1, 2);\nplot(x, y3, 'm-', 'LineWidth', 2.2);\ngrid on;\ntitle('Damped Oscillation: e^{-0.3x} sin(3x)');\nxlabel('x'); ylabel('y(x)');"
+  },
+  {
+   "id": "calc",
+   "label": {
+    "ar": "التفاضل والتكامل (Symbolic)",
+    "en": "Symbolic Calculus"
+   },
+   "code": "syms x\nf = exp(-0.4*x) * sin(3*x);\n\n% 1. Limit & Derivative (Math 1)\nL  = limit(sin(5*x)/x, x, 0);\ndf = diff(f, x);\n\n% 2. Definite Integral (Math 2)\narea = int(f, x, 0, pi);\n\n% 3. Taylor Expansion of sin(x)\nT5 = taylor(sin(x), x, 'Order', 6);\n\ndisp('Limit sin(5x)/x as x->0 ='); disp(L);\ndisp('Symbolic Derivative f''(x) ='); disp(df);\ndisp('Definite Integral [0, pi] ='); disp(double(area));\ndisp('Taylor of sin(x) ='); disp(T5);\n\n% Plot f(x) in Figure 1\nfplot(f, [0 2*pi], 'LineWidth', 2.4);\ngrid on; title('f(x) = exp(-0.4x) * sin(3x)');\nxlabel('x'); ylabel('f(x)');"
+  },
+  {
+   "id": "matrix",
+   "label": {
+    "ar": "المصفوفات و Ax = b",
+    "en": "Matrices & Eigenvalues"
+   },
+   "code": "A = [4 -1  0;\n    -1  4 -1;\n     0 -1  4];\nb = [10; 5; 10];\n\n% Solve linear system Ax = b\nx = A \\ b;\n\n% Determinant & Eigenvalues\nd = det(A);\n[V, D] = eig(A);\neigs = diag(D);\n\ndisp('Solution vector x ='); disp(x);\ndisp('det(A) ='); disp(d);\ndisp('Eigenvalues of A ='); disp(eigs);\n\n% Visualize solution vector with bar chart\nbar([1 2 3], x);\ngrid on; title('Solution Components x_1, x_2, x_3');\nxlabel('Variable Index'); ylabel('Value');"
+  },
+  {
+   "id": "ode",
+   "label": {
+    "ar": "المعادلات التفاضلية ولابلاس",
+    "en": "ODEs & Laplace (Math 3)"
+   },
+   "code": "syms y(t) s\nDy = diff(y, t);\n\n% Solve damped harmonic oscillator\node = diff(y, t, 2) + 2*Dy + 5*y == 0;\nsol = dsolve(ode, [y(0) == 1, Dy(0) == 0]);\n\n% Laplace Transform\nF = laplace(exp(-2*t)*cos(3*t), t, s);\n\ndisp('Closed-Form ODE Solution y(t) ='); disp(sol);\ndisp('Laplace Transform F(s) ='); disp(F);\n\nfplot(sol, [0 5], 'LineWidth', 2.5);\ngrid on;\ntitle('Damped Response: y'''' + 2y'' + 5y = 0');\nxlabel('Time t'); ylabel('y(t)');"
+  },
+  {
+   "id": "plot3d",
+   "label": {
+    "ar": "السطوح 3D (surf)",
+    "en": "3D Surfaces (surf)"
+   },
+   "code": "% Drag the 3D surface with your mouse to rotate!\n[X, Y] = meshgrid(-5:0.35:5, -5:0.35:5);\nR = sqrt(X.^2 + Y.^2) + eps;\nZ = sin(R) ./ R;\n\nsurf(X, Y, Z);\ncolormap(parula);\ncolorbar;\ntitle('3D Sinc Wave: z = sin(r) / r');\nxlabel('X'); ylabel('Y'); zlabel('Z');"
+  },
+  {
+   "id": "fourier",
+   "label": {
+    "ar": "فورييه والإشارات",
+    "en": "Fourier Synthesis"
+   },
+   "code": "t = linspace(0, 2*pi, 350);\ny = zeros(size(t));\n\n% Sum odd sine harmonics (try changing 13 to 25!)\nfor k = 1:2:13\n    y = y + (4/(pi*k)) * sin(k*t);\nend\n\nplot(t, y, 'b-', 'LineWidth', 2.4);\ngrid on;\ntitle('Fourier Series Approximation (Odd Harmonics)');\nxlabel('t (rad)'); ylabel('f(t)');"
+  }
+ ],
+ "title": {
+  "ar": "معمل MATLAB",
+  "en": "MATLAB lab"
+ },
+ "sub": {
+  "ar": "محاكي بسيط بيفهم أوامر السكاشن. مش برنامج MATLAB نفسه.",
+  "en": "A small simulator for section commands. Not MATLAB itself."
+ }
+}

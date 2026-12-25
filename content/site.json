@@ -1,0 +1,578 @@
+{
+ "name": {
+  "ar": "حورية",
+  "en": "Horia"
+ },
+ "public": false,
+ "home": "https://eng-asl.github.io/horia",
+ "theme": {
+  "plum": "#4B255B",
+  "pink": "#FDB4C6",
+  "rose": "#C04F7C",
+  "lilac": "#E0CFF0",
+  "paper": "#F6F0FB",
+  "ink": "#2B1633",
+  "back": "#FFFFFF",
+  "head": "Baloo Bhaijaan 2",
+  "body": "Readex Pro",
+  "size": 18,
+  "radius": 12
+ },
+ "css": "",
+ "styles": {},
+ "notesLayout": "folders",
+ "contact": {
+  "email": "",
+  "whatsapp": "",
+  "linkedin": "",
+  "formKey": ""
+ },
+ "menu": [
+  {
+   "to": "lessons",
+   "label": {
+    "ar": "الدروس",
+    "en": "Lessons"
+   }
+  },
+  {
+   "to": "tools",
+   "label": {
+    "ar": "الأدوات",
+    "en": "Tools"
+   }
+  },
+  {
+   "to": "notes",
+   "label": {
+    "ar": "النوتس",
+    "en": "Notes"
+   }
+  },
+  {
+   "to": "library",
+   "label": {
+    "ar": "المكتبة",
+    "en": "Library"
+   }
+  },
+  {
+   "to": "work",
+   "label": {
+    "ar": "الشغل",
+    "en": "Work"
+   }
+  },
+  {
+   "to": "about",
+   "label": {
+    "ar": "عن حورية",
+    "en": "About Horia"
+   }
+  }
+ ],
+ "footer": {
+  "role": {
+   "ar": "معيدة رياضيات هندسية، جامعة الدلتا",
+   "en": "Engineering maths teaching assistant, Delta University"
+  },
+  "ask": {
+   "ar": "عندك سؤال؟",
+   "en": "Got a question?"
+  },
+  "askText": {
+   "ar": "ابعت المسألة ووصلت فيها لحد فين",
+   "en": "Send the problem and how far you got"
+  }
+ },
+ "pages": [
+  {
+   "slug": "",
+   "title": {
+    "ar": "المعادلة تتشاف، وبعدين تتحفظ",
+    "en": "See the equation, memorise it later"
+   },
+   "desc": {
+    "ar": "دروس وأدوات رياضيات هندسية بتتحرك في إيدك، مع حورية.",
+    "en": "Engineering maths lessons and tools that move in your hands, with Horia."
+   },
+   "sections": [
+    {
+     "type": "hero",
+     "title": {
+      "ar": "المعادلة تتشاف،\nوبعدين تتحفظ.",
+      "en": "See the equation.\nMemorise it later."
+     },
+     "text": {
+      "ar": "أنا حورية، معيدة رياضيات هندسية في جامعة الدلتا. حرّك النقطة: ميل الخط الوردي هو المشتقة.",
+      "en": "I’m Horia. I teach engineering maths at Delta University. Move the point: the slope of the pink line is the derivative."
+     },
+     "button": {
+      "ar": "ابدأ أول درس",
+      "en": "Start lesson one"
+     },
+     "link": "lessons/m1_1",
+     "hint": {
+      "ar": "اسحب النقطة على المنحنى",
+      "en": "Drag the point along the curve"
+     },
+     "image": "img/hero.webp"
+    },
+    {
+     "type": "lessons",
+     "title": {
+      "ar": "18 درس، بترتيب السكشن",
+      "en": "18 lessons, in section order"
+     }
+    },
+    {
+     "type": "boxes",
+     "title": {
+      "ar": "والتكامل؟ صناديق.",
+      "en": "And the integral? Boxes."
+     },
+     "text": {
+      "ar": "املا المساحة تحت المنحنى بستة صناديق، وبعدين بستين، وشوف الغلط بيصغر.",
+      "en": "Fill the area under the curve with six boxes, then sixty, and watch the error shrink."
+     },
+     "button": {
+      "ar": "املا المساحة",
+      "en": "Fill the area"
+     }
+    },
+    {
+     "type": "tools",
+     "title": {
+      "ar": "جرّب بإيدك",
+      "en": "Try it yourself"
+     },
+     "more": {
+      "ar": "كل الأدوات",
+      "en": "All tools"
+     },
+     "ids": [
+      "matlab",
+      "plotter",
+      "bases",
+      "hill"
+     ]
+    },
+    {
+     "type": "notes",
+     "title": {
+      "ar": "من كشكولي",
+      "en": "From my notebook"
+     },
+     "image": "img/bust.webp",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "slug": "lessons",
+   "title": {
+    "ar": "الدروس",
+    "en": "Lessons"
+   },
+   "desc": {
+    "ar": "18 درس في Math 1 و2 و3: الفكرة، مثال محلول، و3 أسئلة.",
+    "en": "18 lessons in Math 1, 2 and 3: the idea, a solved example and 3 questions."
+   },
+   "sections": [
+    {
+     "type": "intro",
+     "title": {
+      "ar": "الدروس",
+      "en": "Lessons"
+     },
+     "text": {
+      "ar": "كل درس فيه الفكرة، ومثال امتحان محلول، و3 أسئلة. العلامة بتظهر جنب اللي خلصته.",
+      "en": "Each lesson has the idea, one solved exam problem and 3 questions. Finished lessons get a tick."
+     },
+     "progress": true,
+     "image": "img/cat_sit_happy.webp"
+    },
+    {
+     "type": "lessons",
+     "title": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "links",
+     "title": {
+      "ar": "وبعد الماث؟",
+      "en": "And after maths?"
+     },
+     "text": {
+      "ar": "نفس الدروس دي هي اللي جوه الحاجات اللي بتسمع عنها.",
+      "en": "These same lessons sit inside the things you hear about."
+     },
+     "items": [
+      {
+       "title": {
+        "ar": "القيم الذاتية",
+        "en": "Eigenvalues"
+       },
+       "text": {
+        "ar": "ضغط الصور وتقليل الأبعاد",
+        "en": "Image compression, fewer dimensions"
+       },
+       "link": "beyond"
+      },
+      {
+       "title": {
+        "ar": "قاعدة السلسلة",
+        "en": "Chain rule"
+       },
+       "text": {
+        "ar": "تدريب الشبكات العصبية",
+        "en": "Training neural networks"
+       },
+       "link": "beyond"
+      },
+      {
+       "title": {
+        "ar": "باقي القسمة والأعداد الأولية",
+        "en": "Remainders and primes"
+       },
+       "text": {
+        "ar": "التشفير وRSA",
+        "en": "Encryption and RSA"
+       },
+       "link": "tools/rsa"
+      },
+      {
+       "title": {
+        "ar": "كروت وجداول للمراجعة",
+        "en": "Cards and tables for revision"
+       },
+       "text": {
+        "ar": "القوانين كلها في مكان واحد",
+        "en": "All the rules in one place"
+       },
+       "link": "review"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "tools",
+   "title": {
+    "ar": "الأدوات",
+    "en": "Tools"
+   },
+   "desc": {
+    "ar": "أدوات رياضيات وفيزيا وتشفير بتتحرك: غيّر رقم وشوف إيه اللي بيحصل.",
+    "en": "Maths, physics and cipher tools that move: change a number and see what happens."
+   },
+   "sections": [
+    {
+     "type": "intro",
+     "title": {
+      "ar": "الأدوات",
+      "en": "Tools"
+     },
+     "text": {
+      "ar": "كل أداة مشهد بيتحرك. غيّر رقم وشوف إيه اللي بيحصل.",
+      "en": "Every tool is a scene that moves. Change a number and see what happens."
+     }
+    },
+    {
+     "type": "matlab",
+     "title": {
+      "ar": "معمل MATLAB",
+      "en": "MATLAB lab"
+     },
+     "text": {
+      "ar": "محرر ونافذة أوامر ورسمة 2D و3D في صفحة واحدة. ابدأ من مثال جاهز، ولو الكود غلط هتعرف ليه.",
+      "en": "An editor, a command window and 2D and 3D figures on one page. Start from a ready example, and if the code is wrong you will see why."
+     },
+     "button": {
+      "ar": "افتح المعمل",
+      "en": "Open the lab"
+     }
+    },
+    {
+     "type": "toolgroups"
+    }
+   ]
+  },
+  {
+   "slug": "notes",
+   "title": {
+    "ar": "النوتس",
+    "en": "Notes"
+   },
+   "desc": {
+    "ar": "نوتس حورية في الرياضيات والبرمجة.",
+    "en": "Horia’s notes on maths and code."
+   },
+   "sections": [
+    {
+     "type": "intro",
+     "title": {
+      "ar": "النوتس",
+      "en": "Notes"
+     },
+     "text": {
+      "ar": "افتح فولدر، أو دوّر على فكرة.",
+      "en": "Open a folder, or search for an idea."
+     }
+    },
+    {
+     "type": "noteindex"
+    }
+   ]
+  },
+  {
+   "slug": "library",
+   "title": {
+    "ar": "المكتبة",
+    "en": "Library"
+   },
+   "desc": {
+    "ar": "شيتات وملخصات PDF.",
+    "en": "Problem sheets and summaries in PDF."
+   },
+   "sections": [
+    {
+     "type": "intro",
+     "title": {
+      "ar": "المكتبة",
+      "en": "Library"
+     },
+     "text": {
+      "ar": "شيتات وملخصات، افتحها أو نزّلها.",
+      "en": "Sheets and summaries to open or download."
+     }
+    },
+    {
+     "type": "library",
+     "empty": {
+      "ar": "لسه مفيش ملفات هنا. ارجع قريب.",
+      "en": "No files here yet. Come back soon."
+     }
+    }
+   ]
+  },
+  {
+   "slug": "review",
+   "title": {
+    "ar": "مراجعة سريعة",
+    "en": "Quick revision"
+   },
+   "desc": {
+    "ar": "كروت وجداول المشتقات والتكاملات.",
+    "en": "Cards and tables for derivatives and integrals."
+   },
+   "sections": [
+    {
+     "type": "intro",
+     "title": {
+      "ar": "مراجعة سريعة",
+      "en": "Quick revision"
+     },
+     "text": {
+      "ar": "افتكر القانون الأول، وبعدين اقلب الكارت.",
+      "en": "Recall the rule first, then turn the card."
+     }
+    },
+    {
+     "type": "cards"
+    },
+    {
+     "type": "tables"
+    }
+   ]
+  },
+  {
+   "slug": "beyond",
+   "title": {
+    "ar": "وبعد الماث؟",
+    "en": "After maths"
+   },
+   "desc": {
+    "ar": "الرياضيات اللي جوه الذكاء الاصطناعي وتعلم الآلة والأمن.",
+    "en": "The maths inside AI, machine learning and security."
+   },
+   "sections": [
+    {
+     "type": "intro",
+     "title": {
+      "ar": "وبعد الماث؟",
+      "en": "After maths"
+     },
+     "text": {
+      "ar": "الرياضيات دي بتشتغل فين بعد الامتحان.",
+      "en": "Where this maths works after the exam."
+     }
+    },
+    {
+     "type": "tracks"
+    }
+   ]
+  },
+  {
+   "slug": "work",
+   "title": {
+    "ar": "الشغل",
+    "en": "Work"
+   },
+   "desc": {
+    "ar": "حكايات من وراء الأدوات.",
+    "en": "Stories behind the tools."
+   },
+   "sections": [
+    {
+     "type": "intro",
+     "title": {
+      "ar": "الشغل",
+      "en": "Work"
+     },
+     "text": {
+      "ar": "",
+      "en": ""
+     }
+    },
+    {
+     "type": "feature",
+     "tool": "derivative",
+     "title": {
+      "ar": "إزاي قطة شرحت المشتقة",
+      "en": "How a cat explained the derivative"
+     },
+     "text": {
+      "ar": "من نقطة على منحنى لأداة بتتلعب.",
+      "en": "From a dot on a curve to a tool you play with."
+     },
+     "button": {
+      "ar": "اقرا الحكاية",
+      "en": "Read the story"
+     },
+     "link": "work-nafisa"
+    }
+   ]
+  },
+  {
+   "slug": "work-nafisa",
+   "title": {
+    "ar": "إزاي قطة شرحت المشتقة",
+    "en": "How a cat explained the derivative"
+   },
+   "desc": {
+    "ar": "دراسة حالة: أداة بتخلي الميل يتشاف.",
+    "en": "Case study: a tool that makes slope visible."
+   },
+   "sections": [
+    {
+     "type": "intro",
+     "title": {
+      "ar": "إزاي قطة شرحت المشتقة",
+      "en": "How a cat explained the derivative"
+     },
+     "text": {
+      "ar": "كل ما الأرض تميل، ضهر نفيسة يميل معاها بنفس الزاوية.",
+      "en": "As the ground tilts, Nafisa’s back tilts by the same angle."
+     },
+     "image": "img/cat_walk_side.webp"
+    },
+    {
+     "type": "text",
+     "blocks": [
+      {
+       "type": "text",
+       "text": {
+        "ar": "## المشكلة\nالمشتقة بتتحفظ كقانون: نزّل الأس واطرح واحد. الطالب يحل المسألة صح، وتسأله \"يعني إيه الرقم ده؟\" ومايعرفش يرد.\n\n## تلات محاولات\n- **نقطة:** بتقول المكان، بس مابتقولش الميل.\n- **نقطة وخط:** الميل موجود، بس محدش بيبص عليه.\n- **قطة:** عينك بتروح لضهرها لوحدها.",
+        "en": "## The problem\nThe derivative is learned as a rule: bring the power down, subtract one. The student solves it, but asked \"what does this number mean?\" has no answer.\n\n## Three tries\n- **A dot:** it says where, but not how steep.\n- **A dot and a line:** the slope is there, but nobody looks at it.\n- **A cat:** your eye goes to her back by itself."
+       }
+      },
+      {
+       "type": "tool",
+       "id": "derivative"
+      },
+      {
+       "type": "text",
+       "text": {
+        "ar": "## الغلطة اللي كانت هتبوظها\nلو مقياس $x$ غير مقياس $y$، زاوية الميل على الشاشة بتبقى كدابة، والقطة بتطير من على الخط. الحل: المحورين بنفس المقياس.",
+        "en": "## The mistake that would have broken it\nIf $x$ and $y$ have different scales, the angle on screen lies and the cat floats off the line. The fix: one scale for both axes."
+       }
+      },
+      {
+       "type": "math",
+       "tex": "\\theta = \\arctan f'(x_0)"
+      },
+      {
+       "type": "text",
+       "text": {
+        "ar": "## النتيجة\nلسه ماجربناهاش مع طلبة. الخطة: سكشن يستخدم الأداة قبل القانون، وبعدها سؤال واحد من غير أرقام: المشتقة هنا موجبة ولا سالبة، وليه؟",
+        "en": "## The result\nIt has not been tried with students yet. The plan: one section uses the tool before the rule, then answers one question with no numbers: is the derivative here positive or negative, and why?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "about",
+   "title": {
+    "ar": "عن حورية",
+    "en": "About Horia"
+   },
+   "desc": {
+    "ar": "معيدة رياضيات هندسية بتحب المعادلة لما تتشاف.",
+    "en": "An engineering maths teaching assistant who likes equations you can see."
+   },
+   "sections": [
+    {
+     "type": "portrait",
+     "title": {
+      "ar": "مهندسة اتصالات، وقعت في حب الماث.",
+      "en": "A communications engineer who fell for maths."
+     },
+     "text": {
+      "ar": "أنا حورية، معيدة رياضيات هندسية في جامعة الدلتا.\n\nبحب المعادلة لما تبقى حاجة تتشاف. وبحب القطط: نفيسة مستخبية في الأدوات.",
+      "en": "I’m Horia, an engineering maths teaching assistant at Delta University.\n\nI like an equation you can see. And I like cats: Nafisa is hiding in the tools."
+     },
+     "image": "img/portrait.webp"
+    },
+    {
+     "type": "gallery",
+     "title": {
+      "ar": "برا السكشن",
+      "en": "Outside class"
+     },
+     "items": [
+      {
+       "image": "img/autumn.webp",
+       "text": {
+        "ar": "كاميرا وماتشا وورق شجر",
+        "en": "A camera, matcha and leaves"
+       }
+      },
+      {
+       "image": "img/baking.webp",
+       "text": {
+        "ar": "مافن طالع من الفرن",
+        "en": "Muffins from the oven"
+       }
+      }
+     ]
+    },
+    {
+     "type": "contact",
+     "title": {
+      "ar": "اسألني",
+      "en": "Ask me"
+     },
+     "text": {
+      "ar": "ابعت المسألة، ووصلت فيها لحد فين. لو كود MATLAB، ابعت رسالة الخطأ كمان.",
+      "en": "Send the problem and how far you got. For MATLAB code, send the error message too."
+     }
+    }
+   ]
+  }
+ ]
+}

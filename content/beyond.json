@@ -1,0 +1,160 @@
+{
+ "tracks": [
+  {
+   "title": {
+    "ar": "الرياضيات والذكاء الاصطناعي",
+    "en": "Mathematics for Artificial Intelligence"
+   },
+   "text": {
+    "ar": "الذكاء الاصطناعي يعتمد على المنطق، نظرية المخططات، والاحتمالات البايزية لاتخاذ قرارات ذكية تحت عدم اليقين.",
+    "en": "AI relies on logic, graph search, probability, and decision theory to reason under uncertainty."
+   },
+   "items": [
+    {
+     "title": {
+      "ar": "المنطق الرياضي والرياضيات المتقطعة",
+      "en": "Propositional & Predicate Logic"
+     },
+     "text": {
+      "ar": "تحويل قواعد المعرفة إلى عبارات منطقية يتيح للأنظمة الذكية استنتاج قرارات دقيقة.",
+      "en": "Formal logic translates rules into computable inference steps."
+     }
+    },
+    {
+     "title": {
+      "ar": "نظرية المخططات والبحث الذكي ($A^*$)",
+      "en": "Graph Theory & Heuristic Search ($A^*$)"
+     },
+     "text": {
+      "ar": "تستخدم المخططات الموزونة ودالة $f(n)=g(n)+h(n)$ لتوجيه الروبوتات والسيارات الذاتية.",
+      "en": "Weighted graphs and heuristics $f(n)=g(n)+h(n)$ power $A^*$ navigation."
+     }
+    },
+    {
+     "title": {
+      "ar": "الاحتمالات والشبكات البايزية",
+      "en": "Probability & Bayesian Networks"
+     },
+     "text": {
+      "ar": "تسمح للأنظمة بالتعامل مع الضوضاء في الحساسات وفلاتر كالمان والتشخيص الذكي.",
+      "en": "Enables reliable reasoning under noisy sensor data."
+     }
+    },
+    {
+     "title": {
+      "ar": "سلاسل ماركوف ونظرية الألعاب",
+      "en": "Markov Decision Processes & Game Theory"
+     },
+     "text": {
+      "ar": "تجمع مصفوفات الانتقال مع التحسين لتعلم أفضل استراتيجية طويلة المدى.",
+      "en": "Combines transition matrices with dynamic programming."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "ar": "الرياضيات وتعلم الآلة",
+    "en": "Mathematics for Machine Learning"
+   },
+   "text": {
+    "ar": "كل شبكة عصبية هي في حقيقتها: ضرب مصفوفات + تفاضل متعدد المتغيرات + تقليل دالة خطأ.",
+    "en": "Every neural network is matrix algebra + multivariable calculus + optimization."
+   },
+   "items": [
+    {
+     "title": {
+      "ar": "الجبر الخطي للبيانات (Eigenvalues, SVD, PCA)",
+      "en": "Linear Algebra for Data (SVD & PCA)"
+     },
+     "text": {
+      "ar": "تُخزن البيانات كمصفوفات ويُستخدم SVD و PCA لتقليل الأبعاد وإزالة الضوضاء.",
+      "en": "SVD and eigendecomposition power PCA and recommender systems."
+     }
+    },
+    {
+     "title": {
+      "ar": "التفاضل والانتشار الخلفي (Backpropagation)",
+      "en": "Multivariable Calculus & Backprop"
+     },
+     "text": {
+      "ar": "تطبيق مباشر لقاعدة السلسلة والمشتقات الجزئية لتدريب أوزان الشبكات العصبية.",
+      "en": "Direct application of multivariable chain rule to train neural weights."
+     }
+    },
+    {
+     "title": {
+      "ar": "التحسين والانحدار التدريجي (Gradient Descent)",
+      "en": "Convex Optimization & Gradient Descent"
+     },
+     "text": {
+      "ar": "تحدد المشتقة اتجاه النزول الأسرع نحو القيمة الصغرى لدالة الخسارة.",
+      "en": "Gradients guide iterative descent toward minimum loss."
+     }
+    },
+    {
+     "title": {
+      "ar": "الإحصاء ونظرية المعلومات (MLE & Entropy)",
+      "en": "Statistical Learning & Information Theory"
+     },
+     "text": {
+      "ar": "تفسر نظرية المعلومات سبب استخدام Cross-Entropy في التصنيف وموازنة التعميم.",
+      "en": "Information theory motivates Cross-Entropy and generalization bounds."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "ar": "الرياضيات والأمن السيبراني",
+    "en": "Mathematics for Cybersecurity"
+   },
+   "text": {
+    "ar": "أمان التشفير الحديث يعتمد على مسائل رياضية سهلة في اتجاه ومستحيلة تقريباً في الاتجاه العكسي.",
+    "en": "Modern cryptography relies on one-way number-theoretic problems."
+   },
+   "items": [
+    {
+     "title": {
+      "ar": "نظرية الأعداد والحساب النمطي ($\\bmod n$)",
+      "en": "Number Theory & Modular Arithmetic"
+     },
+     "text": {
+      "ar": "الحساب النمطي هو لغة التشفير وخوارزمية إقليدس تحسب المفاتيح العكسية.",
+      "en": "Modular arithmetic and Euclid's algorithm compute private decryption keys."
+     }
+    },
+    {
+     "title": {
+      "ar": "الأعداد الأولية وتشفير RSA",
+      "en": "Primes, Euler's Totient & RSA"
+     },
+     "text": {
+      "ar": "ضرب عددين أوليين كبيرين سهل، لكن تحليل $n = p\\cdot q$ يستغرق ملايين السنين.",
+      "en": "RSA rests on the asymmetry of multiplying vs. factoring huge primes."
+     }
+    },
+    {
+     "title": {
+      "ar": "الجبر المجرد والحقول المنتهية (AES)",
+      "en": "Abstract Algebra & Galois Fields $GF(2^8)$"
+     },
+     "text": {
+      "ar": "تُنفّذ عمليات S-Box و MixColumns في AES باستخدام كثيرات الحدود فوق $GF(2^8)$.",
+      "en": "AES S-Box and MixColumns perform polynomial algebra in $GF(2^8)$."
+     }
+    },
+    {
+     "title": {
+      "ar": "المنحنيات الإهليلجية والإنتروبي (ECC)",
+      "en": "Elliptic Curves (ECC) & Entropy"
+     },
+     "text": {
+      "ar": "توفر ECC أماناً قوياً بمفاتيح أصغر وأسرع من RSA التقليدي.",
+      "en": "ECC achieves strong public-key security with compact keys."
+     }
+    }
+   ]
+  }
+ ]
+}

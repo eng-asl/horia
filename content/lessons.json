@@ -1,0 +1,2602 @@
+{
+ "courses": [
+  {
+   "id": "math1",
+   "name": "Math 1",
+   "sub": {
+    "ar": "تفاضل وجبر",
+    "en": "Calculus and algebra"
+   },
+   "lessons": [
+    {
+     "id": "m1_1",
+     "title": {
+      "ar": "الدوال: المجال والمدى والزائدية",
+      "en": "Functions, domain and range"
+     },
+     "intro": {
+      "ar": "أنواع الدوال الجبرية والمثلثية والأسية واللوغاريتمية والزائدية $\\sinh(x), \\cosh(x)$ وتحديد المجال والمدى.",
+      "en": "Algebraic, trig, exponential, logarithmic, and hyperbolic functions $\\sinh(x), \\cosh(x)$."
+     },
+     "eq": "y=f(x),\\; f^{-1}(x)",
+     "points": [
+      {
+       "ar": "تحديد المجال والمدى وفحص التماثل (زوجية / فردية)",
+       "en": "Domain, range, and even/odd symmetry"
+      },
+      {
+       "ar": "إيجاد الدالة العكسية $f^{-1}(x)$",
+       "en": "Computing inverse functions $f^{-1}(x)$"
+      },
+      {
+       "ar": "خواص الدوال الزائدية $\\cosh^2(x) - \\sinh^2(x) = 1$",
+       "en": "Hyperbolic identity $\\cosh^2(x) - \\sinh^2(x) = 1$"
+      }
+     ],
+     "blocks": [],
+     "tool": "plotter",
+     "example": {
+      "q": {
+       "ar": "أوجد مجال الدالة $f(x) = \\frac{\\sqrt{x - 3}}{x - 5}$.",
+       "en": "Find the domain of $f(x) = \\frac{\\sqrt{x - 3}}{x - 5}$."
+      },
+      "steps": [
+       {
+        "ar": "شرط الجذر التربيعي: $x - 3 \\ge 0 \\Rightarrow x \\ge 3$.",
+        "en": "Radical condition: $x - 3 \\ge 0 \\Rightarrow x \\ge 3$."
+       },
+       {
+        "ar": "شرط عدم انعدام المقام: $x - 5 \\neq 0 \\Rightarrow x \\neq 5$.",
+        "en": "Denominator condition: $x - 5 \\neq 0 \\Rightarrow x \\neq 5$."
+       },
+       {
+        "ar": "إذن المجال النهائي هو $[3, 5) \\cup (5, \\infty)$.",
+        "en": "Final Domain: $[3, 5) \\cup (5, \\infty)$."
+       }
+      ]
+     },
+     "use": {
+      "ar": "نمذجة الكابلات المعلقة (Catenary) ومنحنيات الشحن الأسية في الدوائر.",
+      "en": "Modeling hanging cables (catenary) and RC exponential curves."
+     },
+     "matlab": "fplot(@(x) cosh(x), [-3 3], 'LineWidth', 2); grid on;\ntitle('Hyperbolic Cosine: cosh(x)');",
+     "quiz": [
+      {
+       "q": {
+        "ar": "ما هو مجال الدالة $f(x) = \\frac{\\sqrt{x - 2}}{x - 5}$ ؟",
+        "en": "What is the domain of $f(x) = \\frac{\\sqrt{x - 2}}{x - 5}$?"
+       },
+       "opts": [
+        {
+         "ar": "$[2, \\infty)$",
+         "en": "$[2, \\infty)$"
+        },
+        {
+         "ar": "$[2, 5) \\cup (5, \\infty)$",
+         "en": "$[2, 5) \\cup (5, \\infty)$"
+        },
+        {
+         "ar": "$(2, 5)$",
+         "en": "$(2, 5)$"
+        },
+        {
+         "ar": "$\\mathbb{R} \\setminus \\{5\\}$",
+         "en": "$\\mathbb{R} \\setminus \\{5\\}$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "يلزم أن يكون ما تحت الجذر $x - 2 \\ge 0$ أي $x \\ge 2$، كما نستبعد صفر المقام $x \\neq 5$.",
+        "en": "We need $x - 2 \\ge 0$ ($x \\ge 2$) and denominator $x - 5 \\neq 0$ ($x \\neq 5$)."
+       }
+      },
+      {
+       "q": {
+        "ar": "أي من المتطابقات التالية صحيحة للدوال الزائدية؟",
+        "en": "Which hyperbolic identity is always true?"
+       },
+       "opts": [
+        {
+         "ar": "$\\cosh^2(x) + \\sinh^2(x) = 1$",
+         "en": "$\\cosh^2(x) + \\sinh^2(x) = 1$"
+        },
+        {
+         "ar": "$\\cosh^2(x) - \\sinh^2(x) = 1$",
+         "en": "$\\cosh^2(x) - \\sinh^2(x) = 1$"
+        },
+        {
+         "ar": "$\\sinh^2(x) - \\cosh^2(x) = 1$",
+         "en": "$\\sinh^2(x) - \\cosh^2(x) = 1$"
+        },
+        {
+         "ar": "$\\tanh(x) = \\frac{\\cosh(x)}{\\sinh(x)}$",
+         "en": "$\\tanh(x) = \\frac{\\cosh(x)}{\\sinh(x)}$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "المتطابقة الأساسية للدوال الزائدية هي $\\cosh^2(x) - \\sinh^2(x) = 1$ (عكس الإشارة في الدوال المثلثية).",
+        "en": "The fundamental hyperbolic identity is $\\cosh^2(x) - \\sinh^2(x) = 1$."
+       }
+      },
+      {
+       "q": {
+        "ar": "الدالة $f(x) = x^3 \\cos(x)$ هي دالة:",
+        "en": "The function $f(x) = x^3 \\cos(x)$ is:"
+       },
+       "opts": [
+        {
+         "ar": "زوجية (Even)",
+         "en": "Even"
+        },
+        {
+         "ar": "فردية (Odd)",
+         "en": "Odd"
+        },
+        {
+         "ar": "ليست زوجية ولا فردية",
+         "en": "Neither even nor odd"
+        },
+        {
+         "ar": "ثابتة",
+         "en": "Constant"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "لأن $x^3$ فردية و $\\cos(x)$ زوجية، وحاصل ضرب فردية × زوجية يعطي دالة فردية: $f(-x) = -f(x)$.",
+        "en": "$x^3$ is odd and $\\cos(x)$ is even; odd × even = odd."
+       }
+      }
+     ]
+    },
+    {
+     "id": "m1_2",
+     "title": {
+      "ar": "النهايات والاتصال ولوبيتال",
+      "en": "Limits, continuity, L’Hôpital"
+     },
+     "intro": {
+      "ar": "حساب النهايات عند النقاط والمالانهاية، شروط الاتصال، ومعالجة الصور غير المعينة $\\frac{0}{0}$ و $\\frac{\\infty}{\\infty}$.",
+      "en": "Finite/infinite limits, continuity criteria, and indeterminate forms via L'Hôpital's rule."
+     },
+     "eq": "\\lim_{x \\to a} f(x)",
+     "points": [
+      {
+       "ar": "النهاية المثلثية الأساسية $\\lim_{x\\to 0}\\frac{\\sin x}{x} = 1$",
+       "en": "Fundamental trig limit $\\lim_{x\\to 0}\\frac{\\sin x}{x} = 1$"
+      },
+      {
+       "ar": "شروط اتصال الدالة عند نقطة $x = a$",
+       "en": "Continuity criteria at $x = a$"
+      },
+      {
+       "ar": "تطبيق قاعدة لوبيتال للصور غير المعينة",
+       "en": "L'Hôpital's rule for $0/0$ and $\\infty/\\infty$"
+      }
+     ],
+     "blocks": [],
+     "tool": "",
+     "example": {
+      "q": {
+       "ar": "احسب النهاية $\\lim_{x \\to 0} \\frac{e^x - 1 - x}{x^2}$.",
+       "en": "Evaluate $\\lim_{x \\to 0} \\frac{e^x - 1 - x}{x^2}$."
+      },
+      "steps": [
+       {
+        "ar": "بالتعويض المباشر نحصل على $\\frac{0}{0}$ (صورة غير معينة).",
+        "en": "Direct substitution gives $0/0$ (indeterminate)."
+       },
+       {
+        "ar": "نطبق لوبيتال (نشتق البسط والمقام): $\\lim_{x \\to 0} \\frac{e^x - 1}{2x} = \\frac{0}{0}$.",
+        "en": "Apply L'Hôpital once: $\\lim_{x\\to 0}\\frac{e^x-1}{2x} = 0/0$."
+       },
+       {
+        "ar": "نطبق لوبيتال مرة ثانية: $\\lim_{x \\to 0} \\frac{e^x}{2} = \\frac{1}{2}$.",
+        "en": "Apply L'Hôpital again: $\\lim_{x\\to 0}\\frac{e^x}{2} = \\frac{1}{2}$."
+       }
+      ]
+     },
+     "use": {
+      "ar": "تحليل سلوك الأنظمة الهندسية عند حالة الاستقرار (Steady-State).",
+      "en": "Analyzing steady-state engineering system response."
+     },
+     "matlab": "syms x;\nL = limit((exp(x) - 1 - x)/x^2, x, 0)",
+     "quiz": [
+      {
+       "q": {
+        "ar": "ما قيمة النهاية $\\lim_{x \\to 0} \\frac{\\sin(5x)}{x}$ ؟",
+        "en": "What is $\\lim_{x \\to 0} \\frac{\\sin(5x)}{x}$?"
+       },
+       "opts": [
+        {
+         "ar": "$1$",
+         "en": "$1$"
+        },
+        {
+         "ar": "$5$",
+         "en": "$5$"
+        },
+        {
+         "ar": "$\\frac{1}{5}$",
+         "en": "$\\frac{1}{5}$"
+        },
+        {
+         "ar": "$0$",
+         "en": "$0$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "باستخدام القاعدة $\\lim_{x\\to 0}\\frac{\\sin(kx)}{x} = k$ أو بقاعدة لوبيتال: $\\frac{5\\cos(0)}{1} = 5$.",
+        "en": "Using $\\lim_{x\\to 0}\\frac{\\sin(kx)}{x} = k$ or L'Hôpital's rule gives $5$."
+       }
+      },
+      {
+       "q": {
+        "ar": "باستخدام قاعدة لوبيتال، ما قيمة $\\lim_{x \\to 0} \\frac{e^{2x} - 1}{x}$ ؟",
+        "en": "By L'Hôpital's rule, evaluate $\\lim_{x \\to 0} \\frac{e^{2x} - 1}{x}$:"
+       },
+       "opts": [
+        {
+         "ar": "$0$",
+         "en": "$0$"
+        },
+        {
+         "ar": "$1$",
+         "en": "$1$"
+        },
+        {
+         "ar": "$2$",
+         "en": "$2$"
+        },
+        {
+         "ar": "$\\infty$",
+         "en": "$\\infty$"
+        }
+       ],
+       "ans": 2,
+       "why": {
+        "ar": "الصورة $\\frac{0}{0}$، نشتق البسط والمقام فنحصل على $\\lim_{x\\to 0} \\frac{2e^{2x}}{1} = 2$.",
+        "en": "It is $0/0$; differentiating numerator and denominator gives $\\lim_{x\\to 0} 2e^{2x} = 2$."
+       }
+      },
+      {
+       "q": {
+        "ar": "لكي تكون الدالة $f(x)$ متصلة عند $x = a$ يجب أن يتحقق:",
+        "en": "For $f(x)$ to be continuous at $x = a$, we require:"
+       },
+       "opts": [
+        {
+         "ar": "$f(a) = 0$",
+         "en": "$f(a) = 0$"
+        },
+        {
+         "ar": "$\\lim_{x\\to a} f(x) = f(a)$",
+         "en": "$\\lim_{x\\to a} f(x) = f(a)$"
+        },
+        {
+         "ar": "$f'(a) = 0$",
+         "en": "$f'(a) = 0$"
+        },
+        {
+         "ar": "$\\lim_{x\\to \\infty} f(x) = a$",
+         "en": "$\\lim_{x\\to \\infty} f(x) = a$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "شرط الاتصال: أن تكون $f(a)$ معرّفة، والنهاية موجودة، وتساوي قيمة الدالة $\\lim_{x\\to a} f(x) = f(a)$.",
+        "en": "Continuity requires $f(a)$ defined, limit exists, and $\\lim_{x\\to a} f(x) = f(a)$."
+       }
+      }
+     ]
+    },
+    {
+     "id": "m1_3",
+     "title": {
+      "ar": "المشتقة: واقف فين ومايل قد إيه",
+      "en": "The derivative: where you stand and how steep"
+     },
+     "intro": {
+      "ar": "تخيل نفيسة ماشية على المنحنى. في كل نقطة ضهرها بيميل بزاوية، والمشتقة هي ميل الزاوية دي. طالع يعني موجبة، نازل يعني سالبة، وواقف عِدل يعني صفر.",
+      "en": "Picture Nafisa walking along the curve. At each point her back tilts, and the derivative is that slope. Climbing is positive, going down is negative, standing level is zero."
+     },
+     "eq": "\\frac{dy}{dx} = f'(x)",
+     "points": [
+      {
+       "ar": "مشتقات الدوال المثلثية العكسية والزائدية",
+       "en": "Inverse trig & hyperbolic derivatives"
+      },
+      {
+       "ar": "قاعدة السلسلة والاشتقاق الضمني",
+       "en": "Chain rule and implicit differentiation"
+      },
+      {
+       "ar": "الاشتقاق اللوغاريتمي للدوال الأسية المتغيرة $y = x^x$",
+       "en": "Logarithmic differentiation for $y = x^x$"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "text": {
+        "ar": "## من القاطع للمماس\nخد نقطتين على المنحنى ووصّلهم: ده القاطع. قرّب النقطة التانية من الأولى لحد ما المسافة $\\Delta x$ تقرب من الصفر، والقاطع هيبقى هو المماس.",
+        "en": "## From secant to tangent\nJoin two points on the curve: that is the secant. Bring the second point closer until $\\Delta x$ is almost zero, and the secant becomes the tangent."
+       }
+      },
+      {
+       "type": "math",
+       "tex": "f'(x_0) = \\lim_{\\Delta x \\to 0} \\frac{f(x_0+\\Delta x) - f(x_0)}{\\Delta x}"
+      }
+     ],
+     "tool": "derivative",
+     "example": {
+      "q": {
+       "ar": "أوجد المشتقة $\\frac{dy}{dx}$ للدالة $y = x^x$ حيث $x > 0$.",
+       "en": "Find $\\frac{dy}{dx}$ for $y = x^x$ ($x > 0$)."
+      },
+      "steps": [
+       {
+        "ar": "نأخذ $\\ln$ للطرفين: $\\ln(y) = x \\ln(x)$.",
+        "en": "Take $\\ln$ of both sides: $\\ln(y) = x\\ln(x)$."
+       },
+       {
+        "ar": "نشتق ضمنياً بالنسبة لـ $x$: $\\frac{1}{y} y' = \\ln(x) + x \\cdot \\frac{1}{x} = \\ln(x) + 1$.",
+        "en": "Differentiate implicitly: $\\frac{1}{y}y' = \\ln(x) + 1$."
+       },
+       {
+        "ar": "نضرب الطرفين في $y$: $\\frac{dy}{dx} = x^x(\\ln(x) + 1)$.",
+        "en": "Multiply by $y$: $\\frac{dy}{dx} = x^x(\\ln(x) + 1)$."
+       }
+      ]
+     },
+     "use": {
+      "ar": "حساب السرعة والعجلة اللحظية ومعدل تغير التيار $\\frac{di}{dt}$.",
+      "en": "Computing instantaneous velocity, acceleration, and $\\frac{di}{dt}$."
+     },
+     "matlab": "syms x;\ndf = diff(x^x, x)",
+     "quiz": [
+      {
+       "q": {
+        "ar": "ما هي مشتقة الدالة $f(x) = \\ln(x^2 + 1)$ ؟",
+        "en": "What is the derivative of $f(x) = \\ln(x^2 + 1)$?"
+       },
+       "opts": [
+        {
+         "ar": "$\\frac{1}{x^2 + 1}$",
+         "en": "$\\frac{1}{x^2 + 1}$"
+        },
+        {
+         "ar": "$\\frac{2x}{x^2 + 1}$",
+         "en": "$\\frac{2x}{x^2 + 1}$"
+        },
+        {
+         "ar": "$2x \\ln(x^2 + 1)$",
+         "en": "$2x \\ln(x^2 + 1)$"
+        },
+        {
+         "ar": "$\\frac{1}{2x}$",
+         "en": "$\\frac{1}{2x}$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "بقاعدة السلسلة: مشتقة $\\ln(u)$ هي $\\frac{u'}{u} = \\frac{2x}{x^2 + 1}$.",
+        "en": "By the chain rule: $\\frac{d}{dx}[\\ln(u)] = \\frac{u'}{u} = \\frac{2x}{x^2 + 1}$."
+       }
+      },
+      {
+       "q": {
+        "ar": "إذا كانت $x^2 + y^2 = 25$، فإن $\\frac{dy}{dx}$ بالاشتقاق الضمني تساوي:",
+        "en": "If $x^2 + y^2 = 25$, find $\\frac{dy}{dx}$ implicitly:"
+       },
+       "opts": [
+        {
+         "ar": "$\\frac{x}{y}$",
+         "en": "$\\frac{x}{y}$"
+        },
+        {
+         "ar": "$-\\frac{x}{y}$",
+         "en": "$-\\frac{x}{y}$"
+        },
+        {
+         "ar": "$-\\frac{y}{x}$",
+         "en": "$-\\frac{y}{x}$"
+        },
+        {
+         "ar": "$2x + 2y$",
+         "en": "$2x + 2y$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "نشتق الطرفين بالنسبة لـ $x$: $2x + 2y\\frac{dy}{dx} = 0 \\Rightarrow \\frac{dy}{dx} = -\\frac{x}{y}$.",
+        "en": "Differentiating gives $2x + 2y y' = 0 \\Rightarrow y' = -x/y$."
+       }
+      },
+      {
+       "q": {
+        "ar": "ما هي مشتقة الدالة $y = \\tan^{-1}(x)$ ؟",
+        "en": "What is the derivative of $y = \\tan^{-1}(x)$?"
+       },
+       "opts": [
+        {
+         "ar": "$\\frac{1}{\\sqrt{1-x^2}}$",
+         "en": "$\\frac{1}{\\sqrt{1-x^2}}$"
+        },
+        {
+         "ar": "$\\frac{1}{1 + x^2}$",
+         "en": "$\\frac{1}{1 + x^2}$"
+        },
+        {
+         "ar": "$\\sec^2(x)$",
+         "en": "$\\sec^2(x)$"
+        },
+        {
+         "ar": "$-\\frac{1}{1 + x^2}$",
+         "en": "$-\\frac{1}{1 + x^2}$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "قاعدة قياسية مهمة جداً في التفاضل والتكامل: $\\frac{d}{dx}[\\tan^{-1}(x)] = \\frac{1}{1+x^2}$.",
+        "en": "Standard inverse trig derivative: $\\frac{d}{dx}[\\tan^{-1}(x)] = \\frac{1}{1+x^2}$."
+       }
+      }
+     ]
+    },
+    {
+     "id": "m1_4",
+     "title": {
+      "ar": "القيم القصوى وتايلور",
+      "en": "Extrema and Taylor series"
+     },
+     "intro": {
+      "ar": "تحديد القيم العظمى والصغرى ونقاط الانقلاب، مسائل التحسين الهندسي، وتقريب الدوال بتايلور وماكلورين.",
+      "en": "Extrema, concavity, optimization problems, and Taylor/Maclaurin series."
+     },
+     "eq": "\\sum \\frac{f^{(n)}(a)}{n!}(x-a)^n",
+     "points": [
+      {
+       "ar": "اختبار المشتقة الأولى والثانية للقيم القصوى",
+       "en": "First & second derivative tests"
+      },
+      {
+       "ar": "مسائل تعظيم الحجم وتقليل التكلفة الهندسية",
+       "en": "Optimization (max volume / min cost)"
+      },
+      {
+       "ar": "مفكوك تايلور وماكلورين لتقريب الدوال",
+       "en": "Taylor & Maclaurin polynomials"
+      }
+     ],
+     "blocks": [],
+     "tool": "derivative",
+     "example": {
+      "q": {
+       "ar": "أوجد القيمة الصغرى المحلية للدالة $f(x) = x^2 - 4x + 7$.",
+       "en": "Find the local minimum of $f(x) = x^2 - 4x + 7$."
+      },
+      "steps": [
+       {
+        "ar": "نساوي المشتقة الأولى بالصفر: $f'(x) = 2x - 4 = 0 \\Rightarrow x = 2$.",
+        "en": "Set $f'(x) = 2x - 4 = 0 \\Rightarrow x = 2$."
+       },
+       {
+        "ar": "نفحص المشتقة الثانية: $f''(2) = 2 > 0$ (إذن توجد قيمة صغرى محلية).",
+        "en": "Check $f''(2) = 2 > 0 \\Rightarrow$ local minimum."
+       },
+       {
+        "ar": "القيمة الصغرى هي $f(2) = 4 - 8 + 7 = 3$.",
+        "en": "Minimum value: $f(2) = 3$."
+       }
+      ]
+     },
+     "use": {
+      "ar": "تقريب الدوال غير الخطية في الحساسات والمعالجات الرقمية.",
+      "en": "Linearizing nonlinear sensor models in embedded systems."
+     },
+     "matlab": "syms x;\nT = taylor(sin(x), x, 'Order', 7)",
+     "quiz": [
+      {
+       "q": {
+        "ar": "للدالة $f(x) = x^3 - 3x$، ما هي النقاط الحرجة (Critical Points)؟",
+        "en": "Find the critical points of $f(x) = x^3 - 3x$:"
+       },
+       "opts": [
+        {
+         "ar": "$x = 0$ فقط",
+         "en": "$x = 0$ only"
+        },
+        {
+         "ar": "$x = 1, -1$",
+         "en": "$x = 1, -1$"
+        },
+        {
+         "ar": "$x = 3, -3$",
+         "en": "$x = 3, -3$"
+        },
+        {
+         "ar": "$x = 0, 3$",
+         "en": "$x = 0, 3$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "نضع $f'(x) = 3x^2 - 3 = 0 \\Rightarrow x^2 = 1 \\Rightarrow x = \\pm 1$.",
+        "en": "Set $f'(x) = 3x^2 - 3 = 0 \\Rightarrow x = \\pm 1$."
+       }
+      },
+      {
+       "q": {
+        "ar": "إذا كان $f'(c) = 0$ وكان $f''(c) < 0$، فإن عند $x = c$ توجد:",
+        "en": "If $f'(c) = 0$ and $f''(c) < 0$, then at $x = c$ there is a:"
+       },
+       "opts": [
+        {
+         "ar": "قيمة صغرى محلية",
+         "en": "Local minimum"
+        },
+        {
+         "ar": "قيمة عظمى محلية",
+         "en": "Local maximum"
+        },
+        {
+         "ar": "نقطة انقلاب",
+         "en": "Inflection point"
+        },
+        {
+         "ar": "خط تقارب رأسي",
+         "en": "Vertical asymptote"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "عندما تكون المشتقة الثانية سالبة $f''(c) < 0$ يكون المنحنى مقعراً لأسفل، فتكون النقطة قيمة عظمى محلية.",
+        "en": "$f''(c) < 0$ means concave down, so $c$ is a local maximum."
+       }
+      },
+      {
+       "q": {
+        "ar": "ما أول ثلاثة حدود غير صفرية في مفكوك ماكلورين للدالة $\\sin(x)$؟",
+        "en": "What are the first three nonzero Maclaurin terms of $\\sin(x)$?"
+       },
+       "opts": [
+        {
+         "ar": "$1 - \\frac{x^2}{2!} + \\frac{x^4}{4!}$",
+         "en": "$1 - \\frac{x^2}{2!} + \\frac{x^4}{4!}$"
+        },
+        {
+         "ar": "$x - \\frac{x^3}{3!} + \\frac{x^5}{5!}$",
+         "en": "$x - \\frac{x^3}{3!} + \\frac{x^5}{5!}$"
+        },
+        {
+         "ar": "$1 + x + \\frac{x^2}{2!}$",
+         "en": "$1 + x + \\frac{x^2}{2!}$"
+        },
+        {
+         "ar": "$x + \\frac{x^3}{3!} + \\frac{x^5}{5!}$",
+         "en": "$x + \\frac{x^3}{3!} + \\frac{x^5}{5!}$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "دالة $\\sin(x)$ فردية ومتناوبة الإشارة، ومفكوكها $x - \\frac{x^3}{3!} + \\frac{x^5}{5!} - \\cdots$.",
+        "en": "$\\sin(x) = x - \\frac{x^3}{3!} + \\frac{x^5}{5!} - \\cdots$."
+       }
+      }
+     ]
+    },
+    {
+     "id": "m1_5",
+     "title": {
+      "ar": "الكسور الجزئية وذات الحدين",
+      "en": "Partial fractions, binomial"
+     },
+     "intro": {
+      "ar": "تفكيك الكسور الجبرية لعناصر أبسط، مفكوك ذات الحدين العام، والإثبات بالاستنتاج الرياضي.",
+      "en": "Rational decomposition, general binomial expansion, and proof by induction."
+     },
+     "eq": "\\frac{P(x)}{Q(x)} = \\sum \\frac{A_i}{x-r_i}",
+     "points": [
+      {
+       "ar": "تفكيك العوامل الخطية والمكررة والتربيعية",
+       "en": "Linear, repeated, and quadratic denominators"
+      },
+      {
+       "ar": "مفكوك $(1+x)^n$ للأسس الكسرية والسالبة",
+       "en": "Binomial series for fractional/negative powers"
+      },
+      {
+       "ar": "خطوات الإثبات بالاستنتاج الرياضي",
+       "en": "Proof by mathematical induction"
+      }
+     ],
+     "blocks": [],
+     "tool": "",
+     "example": {
+      "q": {
+       "ar": "فكّك الكسر $\\frac{5x - 1}{(x - 1)(x + 2)}$ إلى كسور جزئية.",
+       "en": "Decompose $\\frac{5x - 1}{(x - 1)(x + 2)}$ into partial fractions."
+      },
+      "steps": [
+       {
+        "ar": "نفرض $\\frac{A}{x-1} + \\frac{B}{x+2} \\Rightarrow 5x - 1 = A(x+2) + B(x-1)$.",
+        "en": "Set $5x - 1 = A(x + 2) + B(x - 1)$."
+       },
+       {
+        "ar": "بالتعويض عن $x = 1$: $4 = 3A \\Rightarrow A = \\frac{4}{3}$.",
+        "en": "At $x = 1$: $4 = 3A \\Rightarrow A = \\frac{4}{3}$."
+       },
+       {
+        "ar": "بالتعويض عن $x = -2$: $-11 = -3B \\Rightarrow B = \\frac{11}{3}$.",
+        "en": "At $x = -2$: $-11 = -3B \\Rightarrow B = \\frac{11}{3}$."
+       }
+      ]
+     },
+     "use": {
+      "ar": "خطوة أساسية لحساب التكاملات الكسرية وتحويل لابلاس العكسي.",
+      "en": "Essential for rational integration and inverse Laplace transforms."
+     },
+     "matlab": "% Verify numerical decomposition at x = 3\nx = 3;\nlhs = (5*x - 1)/((x - 1)*(x + 2))\nrhs = (4/3)/(x - 1) + (11/3)/(x + 2)",
+     "quiz": [
+      {
+       "q": {
+        "ar": "ما الصورة الصحيحة لتفكيك $\\frac{3x + 1}{(x - 2)^2}$ إلى كسور جزئية؟",
+        "en": "What is the correct partial fraction form of $\\frac{3x + 1}{(x - 2)^2}$?"
+       },
+       "opts": [
+        {
+         "ar": "$\\frac{A}{x-2} + \\frac{B}{x-2}$",
+         "en": "$\\frac{A}{x-2} + \\frac{B}{x-2}$"
+        },
+        {
+         "ar": "$\\frac{A}{x-2} + \\frac{B}{(x-2)^2}$",
+         "en": "$\\frac{A}{x-2} + \\frac{B}{(x-2)^2}$"
+        },
+        {
+         "ar": "$\\frac{Ax+B}{(x-2)^2}$",
+         "en": "$\\frac{Ax+B}{(x-2)^2}$"
+        },
+        {
+         "ar": "$\\frac{A}{x} + \\frac{B}{x-2}$",
+         "en": "$\\frac{A}{x} + \\frac{B}{x-2}$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "للعامل الخطي المكرر $(x-a)^2$ نكتب كسرين بأس $1$ وأس $2$: $\\frac{A}{x-2} + \\frac{B}{(x-2)^2}$.",
+        "en": "A repeated linear factor $(x-2)^2$ requires $\\frac{A}{x-2} + \\frac{B}{(x-2)^2}$."
+       }
+      },
+      {
+       "q": {
+        "ar": "في مفكوك $(1 + x)^{-1}$ لقيم $|x| < 1$، الناتج يساوي:",
+        "en": "For $|x| < 1$, the binomial expansion of $(1 + x)^{-1}$ is:"
+       },
+       "opts": [
+        {
+         "ar": "$1 + x + x^2 + x^3 + \\cdots$",
+         "en": "$1 + x + x^2 + x^3 + \\cdots$"
+        },
+        {
+         "ar": "$1 - x + x^2 - x^3 + \\cdots$",
+         "en": "$1 - x + x^2 - x^3 + \\cdots$"
+        },
+        {
+         "ar": "$1 - x - x^2 - x^3 - \\cdots$",
+         "en": "$1 - x - x^2 - x^3 - \\cdots$"
+        },
+        {
+         "ar": "$1 + 2x + 3x^2 + \\cdots$",
+         "en": "$1 + 2x + 3x^2 + \\cdots$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "باستخدام متسلسلة ذات الحدين أو الهندسية: $\\frac{1}{1+x} = 1 - x + x^2 - x^3 + \\cdots$.",
+        "en": "$\\frac{1}{1+x} = 1 - x + x^2 - x^3 + \\cdots$ for $|x|<1$."
+       }
+      },
+      {
+       "q": {
+        "ar": "في الإثبات بالاستنتاج الرياضي (Mathematical Induction)، أول خطوة هي:",
+        "en": "What is the first step in a proof by mathematical induction?"
+       },
+       "opts": [
+        {
+         "ar": "إثبات صحة العبارة عند $n = 1$ (Base Case)",
+         "en": "Verify the base case $n = 1$"
+        },
+        {
+         "ar": "افتراض خطأ العبارة",
+         "en": "Assume the statement is false"
+        },
+        {
+         "ar": "أخذ النهاية عند $\\infty$",
+         "en": "Take the limit at $\\infty$"
+        },
+        {
+         "ar": "اشتقاق الطرفين",
+         "en": "Differentiate both sides"
+        }
+       ],
+       "ans": 0,
+       "why": {
+        "ar": "نبدأ دائماً بالتحقق من خطوة الأساس ($n=1$)، ثم نفرض الصحة عند $n=k$ ونثبتها عند $n=k+1$.",
+        "en": "Always verify the base case $n=1$ before the inductive hypothesis and step."
+       }
+      }
+     ]
+    },
+    {
+     "id": "m1_6",
+     "title": {
+      "ar": "الأعداد المركبة والمصفوفات",
+      "en": "Complex numbers, matrices"
+     },
+     "intro": {
+      "ar": "الصورة القطبية وأويلر ونظرية ديموافر، المحددات ومعكوس المصفوفة، وحل الأنظمة الخطية $Ax = b$.",
+      "en": "Polar/Euler forms, De Moivre's theorem, determinants, inverses, and linear systems."
+     },
+     "eq": "Ax = b,\\; z = r e^{i\\theta}",
+     "points": [
+      {
+       "ar": "صيغة أويلر $e^{i\\theta} = \\cos\\theta + i\\sin\\theta$",
+       "en": "Euler's formula $e^{i\\theta} = \\cos\\theta + i\\sin\\theta$"
+      },
+      {
+       "ar": "المحددات ومعكوس المصفوفة $A^{-1}$",
+       "en": "Determinants and matrix inverse $A^{-1}$"
+      },
+      {
+       "ar": "حل الأنظمة الخطية بطريقة جوس وكرامر",
+       "en": "Solving $Ax = b$ via Gauss/Cramer"
+      }
+     ],
+     "blocks": [],
+     "tool": "hill",
+     "example": {
+      "q": {
+       "ar": "حل النظام $2x + y = 5$ و $x + 3y = 10$ باستخدام المحددات.",
+       "en": "Solve $2x + y = 5$ and $x + 3y = 10$ using determinants."
+      },
+      "steps": [
+       {
+        "ar": "نحسب المحدد العام: $\\Delta = (2)(3) - (1)(1) = 5$.",
+        "en": "Determinant $\\Delta = 2(3) - 1(1) = 5$."
+       },
+       {
+        "ar": "نحسب $\\Delta_x = (5)(3) - (1)(10) = 5 \\Rightarrow x = \\frac{5}{5} = 1$.",
+        "en": "$\\Delta_x = 5(3) - 1(10) = 5 \\Rightarrow x = 1$."
+       },
+       {
+        "ar": "نحسب $\\Delta_y = (2)(10) - (5)(1) = 15 \\Rightarrow y = \\frac{15}{5} = 3$.",
+        "en": "$\\Delta_y = 2(10) - 5(1) = 15 \\Rightarrow y = 3$."
+       }
+      ]
+     },
+     "use": {
+      "ar": "تحليل دوائر التيار المتردد (AC Phasors) واتزان المنشآت.",
+      "en": "AC circuit phasors and structural equilibrium."
+     },
+     "matlab": "A = [2 1; 1 3]; b = [5; 10];\nx = A \\ b",
+     "quiz": [
+      {
+       "q": {
+        "ar": "إذا كان محدد مصفوفة مربعة $\\det(A) = 0$، فإن المصفوفة $A$:",
+        "en": "If $\\det(A) = 0$ for a square matrix $A$, then:"
+       },
+       "opts": [
+        {
+         "ar": "لها معكوس وحيد دائماً",
+         "en": "Always has a unique inverse"
+        },
+        {
+         "ar": "ليس لها معكوس $A^{-1}$ (Singular)",
+         "en": "Has no inverse $A^{-1}$ (Singular)"
+        },
+        {
+         "ar": "كل عناصرها أصفار",
+         "en": "Must be all zeros"
+        },
+        {
+         "ar": "مصفوفة وحدة",
+         "en": "Is the identity matrix"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "المصفوفة التي محددها يساوي صفراً تسمى مصفوفة مفردة (Singular) ولا يمكن إيجاد معكوسها $A^{-1}$.",
+        "en": "A singular matrix ($\\det(A)=0$) is not invertible."
+       }
+      },
+      {
+       "q": {
+        "ar": "بقانون أويلر، ما قيمة $e^{i\\pi} + 1$ ؟",
+        "en": "By Euler's formula, what is $e^{i\\pi} + 1$?"
+       },
+       "opts": [
+        {
+         "ar": "$2$",
+         "en": "$2$"
+        },
+        {
+         "ar": "$0$",
+         "en": "$0$"
+        },
+        {
+         "ar": "$-1$",
+         "en": "$-1$"
+        },
+        {
+         "ar": "$i$",
+         "en": "$i$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "لأن $e^{i\\pi} = \\cos(\\pi) + i\\sin(\\pi) = -1 + 0 = -1$، إذن $e^{i\\pi} + 1 = 0$.",
+        "en": "$e^{i\\pi} = \\cos\\pi + i\\sin\\pi = -1$, so $e^{i\\pi} + 1 = 0$."
+       }
+      },
+      {
+       "q": {
+        "ar": "ما قيمة المحدد $\\det\\begin{pmatrix} 3 & 2 \\\\ 1 & 4 \\end{pmatrix}$ ؟",
+        "en": "Compute $\\det\\begin{pmatrix} 3 & 2 \\\\ 1 & 4 \\end{pmatrix}$:"
+       },
+       "opts": [
+        {
+         "ar": "$14$",
+         "en": "$14$"
+        },
+        {
+         "ar": "$10$",
+         "en": "$10$"
+        },
+        {
+         "ar": "$6$",
+         "en": "$6$"
+        },
+        {
+         "ar": "$-10$",
+         "en": "$-10$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "المحدد $= (3)(4) - (2)(1) = 12 - 2 = 10$.",
+        "en": "$\\det = (3)(4) - (2)(1) = 10$."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "math2",
+   "name": "Math 2",
+   "sub": {
+    "ar": "تكامل ومتغيرات",
+    "en": "Integrals, many variables"
+   },
+   "lessons": [
+    {
+     "id": "m2_1",
+     "title": {
+      "ar": "التكامل والنظرية الأساسية",
+      "en": "Integrals and the FTC"
+     },
+     "intro": {
+      "ar": "قواعد التكامل القياسية، مجموع ريمان، واختصارات التكامل للدوال الزوجية والفردية.",
+      "en": "Standard antiderivatives, Riemann sums, and definite integral symmetry properties."
+     },
+     "eq": "\\int_a^b f(x)\\,dx = F(b)-F(a)",
+     "points": [
+      {
+       "ar": "الجدول القياسي للتكاملات الأساسية",
+       "en": "Standard integration formulas"
+      },
+      {
+       "ar": "النظرية الأساسية للتفاضل والتكامل (FTC)",
+       "en": "Fundamental Theorem of Calculus"
+      },
+      {
+       "ar": "اختصارات الدوال الزوجية والفردية على $[-a, a]$",
+       "en": "Even/odd symmetry shortcuts on $[-a, a]$"
+      }
+     ],
+     "blocks": [],
+     "tool": "integral",
+     "example": {
+      "q": {
+       "ar": "احسب التكامل المحدود $\\int_{-2}^{2} (x^3 + 3x^2)\\,dx$.",
+       "en": "Evaluate $\\int_{-2}^{2} (x^3 + 3x^2)\\,dx$."
+      },
+      "steps": [
+       {
+        "ar": "الدالة $x^3$ فردية على فترة متماثلة $[-2, 2]$ إذن تكاملها $= 0$.",
+        "en": "$x^3$ is odd on $[-2, 2] \\Rightarrow$ integral is $0$."
+       },
+       {
+        "ar": "الدالة $3x^2$ زوجية إذن تكاملها $= 2\\int_{0}^{2} 3x^2\\,dx$.",
+        "en": "$3x^2$ is even $\\Rightarrow 2\\int_0^2 3x^2\\,dx$."
+       },
+       {
+        "ar": "الناتج $= 2\\left[x^3\\right]_0^2 = 2(8) = 16$.",
+        "en": "Result $= 2[x^3]_0^2 = 16$."
+       }
+      ]
+     },
+     "use": {
+      "ar": "حساب الشغل المبذول والإزاحة والطاقة الكلية.",
+      "en": "Computing mechanical work, displacement, and total energy."
+     },
+     "matlab": "syms x;\nval = int(x^3 + 3*x^2, x, -2, 2)",
+     "quiz": [
+      {
+       "q": {
+        "ar": "ما قيمة التكامل المحدود $\\int_{-\\pi}^{\\pi} \\sin(x)\\,dx$ ؟",
+        "en": "What is $\\int_{-\\pi}^{\\pi} \\sin(x)\\,dx$?"
+       },
+       "opts": [
+        {
+         "ar": "$2$",
+         "en": "$2$"
+        },
+        {
+         "ar": "$\\pi$",
+         "en": "$\\pi$"
+        },
+        {
+         "ar": "$0$",
+         "en": "$0$"
+        },
+        {
+         "ar": "$-2$",
+         "en": "$-2$"
+        }
+       ],
+       "ans": 2,
+       "why": {
+        "ar": "لأن $\\sin(x)$ دالة فردية على فترة متماثلة $[-\\pi, \\pi]$، فالمساحة الموجبة تلغي السالبة ويكون الناتج $0$.",
+        "en": "$\\sin(x)$ is odd on $[-\\pi, \\pi]$, so positive and negative areas cancel to $0$."
+       }
+      },
+      {
+       "q": {
+        "ar": "ما قيمة التكامل $\\int_{0}^{2} 3x^2\\,dx$ ؟",
+        "en": "Evaluate $\\int_{0}^{2} 3x^2\\,dx$:"
+       },
+       "opts": [
+        {
+         "ar": "$6$",
+         "en": "$6$"
+        },
+        {
+         "ar": "$8$",
+         "en": "$8$"
+        },
+        {
+         "ar": "$12$",
+         "en": "$12$"
+        },
+        {
+         "ar": "$4$",
+         "en": "$4$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "التكامل هو $[x^3]_0^2 = 2^3 - 0 = 8$.",
+        "en": "Antiderivative is $x^3$, evaluated from $0$ to $2$ gives $8$."
+       }
+      },
+      {
+       "q": {
+        "ar": "حسب النظرية الأساسية للتفاضل والتكامل، $\\frac{d}{dx} \\int_0^x \\cos(t^2)\\,dt$ تساوي:",
+        "en": "By the Fundamental Theorem of Calculus, $\\frac{d}{dx} \\int_0^x \\cos(t^2)\\,dt$ equals:"
+       },
+       "opts": [
+        {
+         "ar": "$\\sin(x^2)$",
+         "en": "$\\sin(x^2)$"
+        },
+        {
+         "ar": "$\\cos(x^2)$",
+         "en": "$\\cos(x^2)$"
+        },
+        {
+         "ar": "$-2x\\sin(x^2)$",
+         "en": "$-2x\\sin(x^2)$"
+        },
+        {
+         "ar": "$\\cos(t^2)$",
+         "en": "$\\cos(t^2)$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "الاشتقاق يلغي التكامل المحدود ذي الحد العلوي $x$، فنستبدل $t$ بـ $x$ مباشرة: $\\cos(x^2)$.",
+        "en": "By FTC Part 1, differentiating the integral simply evaluates the integrand at $x$: $\\cos(x^2)$."
+       }
+      }
+     ]
+    },
+    {
+     "id": "m2_2",
+     "title": {
+      "ar": "التعويض والتجزيء",
+      "en": "Substitution and by parts"
+     },
+     "intro": {
+      "ar": "اختيار الطريقة الأنسب للتكامل، أولوية LIATE للتجزيء، والتعويضات المثلثية للجذور.",
+      "en": "Substitution, integration by parts (LIATE), and trig substitutions for radicals."
+     },
+     "eq": "\\int u\\,dv = uv - \\int v\\,du",
+     "points": [
+      {
+       "ar": "التكامل بالتجزيء والطريقة الجدولية",
+       "en": "By parts & tabular integration"
+      },
+      {
+       "ar": "التعويضات المثلثية لجذور $\\sqrt{a^2 \\pm x^2}$",
+       "en": "Trig substitutions for $\\sqrt{a^2 \\pm x^2}$"
+      },
+      {
+       "ar": "تكامل الدوال الكسرية بالكسور الجزئية",
+       "en": "Rational integration via partial fractions"
+      }
+     ],
+     "blocks": [],
+     "tool": "",
+     "example": {
+      "q": {
+       "ar": "احسب بالتجزيء: $\\int x e^x\\,dx$.",
+       "en": "Evaluate by parts: $\\int x e^x\\,dx$."
+      },
+      "steps": [
+       {
+        "ar": "نختار $u = x \\Rightarrow du = dx$، و $dv = e^x\\,dx \\Rightarrow v = e^x$.",
+        "en": "Let $u = x$ ($du = dx$), $dv = e^x\\,dx$ ($v = e^x$)."
+       },
+       {
+        "ar": "نطبق القانون: $uv - \\int v\\,du = x e^x - \\int e^x\\,dx$.",
+        "en": "Apply $uv - \\int v\\,du = x e^x - \\int e^x\\,dx$."
+       },
+       {
+        "ar": "الناتج النهائي: $e^x(x - 1) + C$.",
+        "en": "Final result: $e^x(x - 1) + C$."
+       }
+      ]
+     },
+     "use": {
+      "ar": "تحليل طاقة الإشارات وحساب معاملات متسلسلة فورييه.",
+      "en": "Signal energy integrals and Fourier coefficients."
+     },
+     "matlab": "syms x;\narea = int(x*exp(x), x, 0, 1)",
+     "quiz": [
+      {
+       "q": {
+        "ar": "لحساب $\\int x \\ln(x)\\,dx$ بالتجزيء (حسب أولوية LIATE)، نختار $u = $:",
+        "en": "For $\\int x \\ln(x)\\,dx$ by parts (LIATE), choose $u = $:"
+       },
+       "opts": [
+        {
+         "ar": "$x$",
+         "en": "$x$"
+        },
+        {
+         "ar": "$\\ln(x)$",
+         "en": "$\\ln(x)$"
+        },
+        {
+         "ar": "$x\\ln(x)$",
+         "en": "$x\\ln(x)$"
+        },
+        {
+         "ar": "$1$",
+         "en": "$1$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "الدالة اللوغاريتمية (L) تسبق الجبرية (A) في أولوية LIATE، لذا نختار $u = \\ln(x)$ و $dv = x\\,dx$.",
+        "en": "Logarithmic (L) comes before Algebraic (A) in LIATE, so $u = \\ln(x)$."
+       }
+      },
+      {
+       "q": {
+        "ar": "التعويض المثلثي المناسب للتكامل الذي يحتوي على $\\sqrt{a^2 - x^2}$ هو:",
+        "en": "The standard trig substitution for $\\sqrt{a^2 - x^2}$ is:"
+       },
+       "opts": [
+        {
+         "ar": "$x = a\\tan\\theta$",
+         "en": "$x = a\\tan\\theta$"
+        },
+        {
+         "ar": "$x = a\\sin\\theta$",
+         "en": "$x = a\\sin\\theta$"
+        },
+        {
+         "ar": "$x = a\\sec\\theta$",
+         "en": "$x = a\\sec\\theta$"
+        },
+        {
+         "ar": "$x = a\\cosh\\theta$",
+         "en": "$x = a\\cosh\\theta$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "عند وضع $x = a\\sin\\theta$ يصبح الجذر $\\sqrt{a^2(1-\\sin^2\\theta)} = a\\cos\\theta$.",
+        "en": "Setting $x = a\\sin\\theta$ simplifies $\\sqrt{a^2 - x^2} = a\\cos\\theta$."
+       }
+      },
+      {
+       "q": {
+        "ar": "ما ناتج التكامل $\\int \\frac{2x}{x^2 + 1}\\,dx$ ؟",
+        "en": "Evaluate $\\int \\frac{2x}{x^2 + 1}\\,dx$:"
+       },
+       "opts": [
+        {
+         "ar": "$\\tan^{-1}(x) + C$",
+         "en": "$\\tan^{-1}(x) + C$"
+        },
+        {
+         "ar": "$\\ln(x^2 + 1) + C$",
+         "en": "$\\ln(x^2 + 1) + C$"
+        },
+        {
+         "ar": "$\\frac{1}{x^2+1} + C$",
+         "en": "$\\frac{1}{x^2+1} + C$"
+        },
+        {
+         "ar": "$2\\ln(x) + C$",
+         "en": "$2\\ln(x) + C$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "البسط $2x$ هو بالضبط مشتقة المقام $x^2 + 1$، إذن التكامل يساوي $\\ln|x^2 + 1| + C$.",
+        "en": "The numerator is the exact derivative of the denominator, yielding $\\ln(x^2+1)+C$."
+       }
+      }
+     ]
+    },
+    {
+     "id": "m2_3",
+     "title": {
+      "ar": "المساحات وطول القوس والحجوم",
+      "en": "Area, arc length, volume"
+     },
+     "intro": {
+      "ar": "حساب المساحة بين منحنيين، طول القوس، وحجوم الأجسام الدورانية بالأقراص والحلقات.",
+      "en": "Area between curves, arc length, and disk/washer/shell volumes of revolution."
+     },
+     "eq": "V = \\pi \\int_a^b [f(x)]^2\\,dx",
+     "points": [
+      {
+       "ar": "طريقة الأقراص والحلقات والقشرات الأسطوانية",
+       "en": "Disk, washer, and cylindrical shell methods"
+      },
+      {
+       "ar": "قانون طول القوس $L = \\int \\sqrt{1+(y')^2}\\,dx$",
+       "en": "Arc length $L = \\int \\sqrt{1+(y')^2}\\,dx$"
+      },
+      {
+       "ar": "حساب مركز الثقل وعزم القصور الذاتي",
+       "en": "Centroids and moments of inertia"
+      }
+     ],
+     "blocks": [],
+     "tool": "integral",
+     "example": {
+      "q": {
+       "ar": "أوجد حجم الجسم الناتج من دوران $y = \\sqrt{x}$ حول محور $X$ على $[0, 4]$.",
+       "en": "Find the volume rotating $y = \\sqrt{x}$ about the X-axis on $[0, 4]$."
+      },
+      "steps": [
+       {
+        "ar": "نستخدم قانون الأقراص: $V = \\pi \\int_0^4 (\\sqrt{x})^2\\,dx$.",
+        "en": "Disk method: $V = \\pi \\int_0^4 (\\sqrt{x})^2\\,dx$."
+       },
+       {
+        "ar": "نبسّط التكامل: $V = \\pi \\int_0^4 x\\,dx = \\pi \\left[\\frac{x^2}{2}\\right]_0^4$.",
+        "en": "Simplify: $\\pi [x^2/2]_0^4$."
+       },
+       {
+        "ar": "الناتج: $V = 8\\pi$ وحدة مكعبة.",
+        "en": "Result: $V = 8\\pi$ cubic units."
+       }
+      ]
+     },
+     "use": {
+      "ar": "تصميم الخزانات والأجزاء الميكانيكية الدورانية.",
+      "en": "Designing tanks and rotated mechanical components."
+     },
+     "matlab": "syms x;\nV = pi * int(x, x, 0, 4)",
+     "quiz": [
+      {
+       "q": {
+        "ar": "قانون حجم الجسم الناتج من دوران $y = f(x)$ حول محور $X$ بطريقة الأقراص هو:",
+        "en": "The Disk Method formula for volume rotated about the X-axis is:"
+       },
+       "opts": [
+        {
+         "ar": "$V = 2\\pi \\int_a^b f(x)\\,dx$",
+         "en": "$V = 2\\pi \\int_a^b f(x)\\,dx$"
+        },
+        {
+         "ar": "$V = \\pi \\int_a^b [f(x)]^2\\,dx$",
+         "en": "$V = \\pi \\int_a^b [f(x)]^2\\,dx$"
+        },
+        {
+         "ar": "$V = \\int_a^b [f(x)]^2\\,dx$",
+         "en": "$V = \\int_a^b [f(x)]^2\\,dx$"
+        },
+        {
+         "ar": "$V = \\pi \\int_a^b f(x)\\,dx$",
+         "en": "$V = \\pi \\int_a^b f(x)\\,dx$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "مساحة القرص الدائري $\\pi r^2 = \\pi [f(x)]^2$ ونكاملها على $[a, b]$.",
+        "en": "Each cross-section disk has area $\\pi [f(x)]^2$, integrated over $[a,b]$."
+       }
+      },
+      {
+       "q": {
+        "ar": "قانون طول القوس (Arc Length) للمنحنى $y = f(x)$ على $[a, b]$ هو:",
+        "en": "The arc length formula for $y = f(x)$ on $[a, b]$ is:"
+       },
+       "opts": [
+        {
+         "ar": "$\\int_a^b \\sqrt{1 + f(x)^2}\\,dx$",
+         "en": "$\\int_a^b \\sqrt{1 + f(x)^2}\\,dx$"
+        },
+        {
+         "ar": "$\\int_a^b \\sqrt{1 + [f'(x)]^2}\\,dx$",
+         "en": "$\\int_a^b \\sqrt{1 + [f'(x)]^2}\\,dx$"
+        },
+        {
+         "ar": "$\\int_a^b [f'(x)]^2\\,dx$",
+         "en": "$\\int_a^b [f'(x)]^2\\,dx$"
+        },
+        {
+         "ar": "$2\\pi \\int_a^b f'(x)\\,dx$",
+         "en": "$2\\pi \\int_a^b f'(x)\\,dx$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "عنصر طول القوس هو $ds = \\sqrt{dx^2 + dy^2} = \\sqrt{1 + [f'(x)]^2}\\,dx$.",
+        "en": "Arc length element $ds = \\sqrt{1 + [f'(x)]^2}\\,dx$."
+       }
+      },
+      {
+       "q": {
+        "ar": "المساحة المحصورة بين $y = x^2$ و $y = x$ على $[0, 1]$ تساوي:",
+        "en": "The area between $y = x$ and $y = x^2$ on $[0, 1]$ is:"
+       },
+       "opts": [
+        {
+         "ar": "$\\frac{1}{2}$",
+         "en": "$\\frac{1}{2}$"
+        },
+        {
+         "ar": "$\\frac{1}{3}$",
+         "en": "$\\frac{1}{3}$"
+        },
+        {
+         "ar": "$\\frac{1}{6}$",
+         "en": "$\\frac{1}{6}$"
+        },
+        {
+         "ar": "$\\frac{1}{4}$",
+         "en": "$\\frac{1}{4}$"
+        }
+       ],
+       "ans": 2,
+       "why": {
+        "ar": "على $[0,1]$ يكون $x \\ge x^2$، فالمساحة $= \\int_0^1 (x - x^2)\\,dx = \\frac{1}{2} - \\frac{1}{3} = \\frac{1}{6}$.",
+        "en": "$\\int_0^1 (x - x^2)\\,dx = \\frac{1}{2} - \\frac{1}{3} = \\frac{1}{6}$."
+       }
+      }
+     ]
+    },
+    {
+     "id": "m2_4",
+     "title": {
+      "ar": "القطبي والمعتل ودالة جاما",
+      "en": "Polar, improper, gamma"
+     },
+     "intro": {
+      "ar": "رسم المنحنيات القطبية وحساب مساحتها، تقارب التكاملات المعتلة، ودالتي جاما وبيتا.",
+      "en": "Polar curves/area, improper integral convergence, and Gamma/Beta functions."
+     },
+     "eq": "r = f(\\theta),\\; \\int_a^\\infty f(x)\\,dx",
+     "points": [
+      {
+       "ar": "المساحة القطبية $A = \\frac{1}{2}\\int_\\alpha^\\beta r^2\\,d\\theta$",
+       "en": "Polar area $A = \\frac{1}{2}\\int_\\alpha^\\beta r^2\\,d\\theta$"
+      },
+      {
+       "ar": "اختبار تقارب التكاملات المعتلة عند $\\infty$",
+       "en": "Improper integral convergence"
+      },
+      {
+       "ar": "خواص دالة جاما $\\Gamma(n+1) = n!$",
+       "en": "Gamma function $\\Gamma(n+1) = n!$"
+      }
+     ],
+     "blocks": [],
+     "tool": "plotter",
+     "example": {
+      "q": {
+       "ar": "احسب التكامل المعتل $\\int_0^\\infty e^{-3x}\\,dx$.",
+       "en": "Evaluate the improper integral $\\int_0^\\infty e^{-3x}\\,dx$."
+      },
+      "steps": [
+       {
+        "ar": "نحوّله إلى نهاية: $\\lim_{b\\to\\infty} \\left[-\\frac{1}{3}e^{-3x}\\right]_0^b$.",
+        "en": "Write as limit: $\\lim_{b\\to\\infty} [-\\frac{1}{3}e^{-3x}]_0^b$."
+       },
+       {
+        "ar": "نعوّض بالحدود: $\\lim_{b\\to\\infty} \\left(-\\frac{1}{3}e^{-3b} + \\frac{1}{3}\\right)$.",
+        "en": "Evaluate bounds: $\\lim_{b\\to\\infty} (-\\frac{1}{3}e^{-3b} + \\frac{1}{3})$."
+       },
+       {
+        "ar": "بما أن $e^{-3b} \\to 0$، فالتكامل متقارب وقيمته $\\frac{1}{3}$.",
+        "en": "Since $e^{-3b} \\to 0$, it converges to $\\frac{1}{3}$."
+       }
+      ]
+     },
+     "use": {
+      "ar": "أنماط إشعاع الهوائيات وتوزيعات الاحتمالات.",
+      "en": "Antenna radiation patterns and probability densities."
+     },
+     "matlab": "t = linspace(0, 2*pi, 300);\nr = 2*cos(3*t);\npolarplot(t, r);\ntitle('Polar Rose r = 2cos(3*theta)');",
+     "quiz": [
+      {
+       "q": {
+        "ar": "ما قيمة دالة جاما $\\Gamma(5)$ ؟",
+        "en": "What is the value of the Gamma function $\\Gamma(5)$?"
+       },
+       "opts": [
+        {
+         "ar": "$120$",
+         "en": "$120$"
+        },
+        {
+         "ar": "$24$",
+         "en": "$24$"
+        },
+        {
+         "ar": "$5$",
+         "en": "$5$"
+        },
+        {
+         "ar": "$6$",
+         "en": "$6$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "من خاصية دالة جاما للأعداد الصحيحة الموجبة: $\\Gamma(n+1) = n!$، إذن $\\Gamma(5) = 4! = 24$.",
+        "en": "$\\Gamma(n+1) = n!$, so $\\Gamma(5) = 4! = 24$."
+       }
+      },
+      {
+       "q": {
+        "ar": "التكامل المعتل $\\int_1^\\infty \\frac{1}{x^p}\\,dx$ يكون متقارباً عندما:",
+        "en": "The improper integral $\\int_1^\\infty \\frac{1}{x^p}\\,dx$ converges when:"
+       },
+       "opts": [
+        {
+         "ar": "$p < 1$",
+         "en": "$p < 1$"
+        },
+        {
+         "ar": "$p = 1$",
+         "en": "$p = 1$"
+        },
+        {
+         "ar": "$p > 1$",
+         "en": "$p > 1$"
+        },
+        {
+         "ar": "$p \\le 0$",
+         "en": "$p \\le 0$"
+        }
+       ],
+       "ans": 2,
+       "why": {
+        "ar": "يتقارب التكامل $\\int_1^\\infty \\frac{dx}{x^p}$ فقط عندما $p > 1$ وقيمته $\\frac{1}{p-1}$.",
+        "en": "The p-integral converges if and only if $p > 1$."
+       }
+      },
+      {
+       "q": {
+        "ar": "قانون حساب المساحة في الإحداثيات القطبية للمنحنى $r = f(\\theta)$ هو:",
+        "en": "The polar area formula for $r = f(\\theta)$ is:"
+       },
+       "opts": [
+        {
+         "ar": "$\\int_\\alpha^\\beta r\\,d\\theta$",
+         "en": "$\\int_\\alpha^\\beta r\\,d\\theta$"
+        },
+        {
+         "ar": "$\\frac{1}{2}\\int_\\alpha^\\beta r^2\\,d\\theta$",
+         "en": "$\\frac{1}{2}\\int_\\alpha^\\beta r^2\\,d\\theta$"
+        },
+        {
+         "ar": "$\\pi \\int_\\alpha^\\beta r^2\\,d\\theta$",
+         "en": "$\\pi \\int_\\alpha^\\beta r^2\\,d\\theta$"
+        },
+        {
+         "ar": "$2\\int_\\alpha^\\beta r\\,d\\theta$",
+         "en": "$2\\int_\\alpha^\\beta r\\,d\\theta$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "مساحة القطاع الدائري الصغير هي $\\frac{1}{2}r^2\\,d\\theta$.",
+        "en": "Each polar sector has infinitesimal area $\\frac{1}{2}r^2\\,d\\theta$."
+       }
+      }
+     ]
+    },
+    {
+     "id": "m2_5",
+     "title": {
+      "ar": "المتسلسلات والتقارب",
+      "en": "Series and convergence"
+     },
+     "intro": {
+      "ar": "اختبارات النسبة والجذر والمقارنة والمتسلسلات المتناوبة ونصف قطر التقارب.",
+      "en": "Ratio, Root, Comparison, Alternating tests, and power series convergence."
+     },
+     "eq": "\\sum_{n=1}^{\\infty} a_n",
+     "points": [
+      {
+       "ar": "اختبار النسبة $L = \\lim_{n\\to\\infty}|\\frac{a_{n+1}}{a_n}|$",
+       "en": "Ratio test $L = \\lim_{n\\to\\infty}|\\frac{a_{n+1}}{a_n}|$"
+      },
+      {
+       "ar": "التقارب المطلق والمشروط",
+       "en": "Absolute vs. conditional convergence"
+      },
+      {
+       "ar": "فترة ونصف قطر التقارب لمتسلسلات القوى",
+       "en": "Radius and interval of convergence"
+      }
+     ],
+     "blocks": [],
+     "tool": "",
+     "example": {
+      "q": {
+       "ar": "اختبر تقارب المتسلسلة $\\sum_{n=1}^{\\infty} \\frac{2^n}{n!}$.",
+       "en": "Test convergence of $\\sum_{n=1}^{\\infty} \\frac{2^n}{n!}$."
+      },
+      "steps": [
+       {
+        "ar": "نطبق اختبار النسبة: $L = \\lim_{n\\to\\infty} \\left|\\frac{a_{n+1}}{a_n}\\right|$.",
+        "en": "Apply Ratio Test: $L = \\lim |a_{n+1}/a_n|$."
+       },
+       {
+        "ar": "نبسّط النسبة: $\\frac{2^{n+1}}{(n+1)!} \\cdot \\frac{n!}{2^n} = \\frac{2}{n + 1}$.",
+        "en": "Simplify ratio to $\\frac{2}{n + 1}$."
+       },
+       {
+        "ar": "النهاية $L = 0 < 1$ إذن المتسلسلة متقاربة (ومجموعها $e^2 - 1$).",
+        "en": "$L = 0 < 1 \\Rightarrow$ converges (sum $= e^2 - 1$)."
+       }
+      ]
+     },
+     "use": {
+      "ar": "استقرار المرشحات الرقمية والتقريب العددي.",
+      "en": "Digital filter stability and numerical convergence."
+     },
+     "matlab": "s = 0;\nfor n = 1:12\n    s = s + (2^n)/factorial(n);\nend\ndisp('Partial sum (12 terms):'); disp(s);\ndisp('Exact e^2 - 1:'); disp(exp(2) - 1);",
+     "quiz": [
+      {
+       "q": {
+        "ar": "باستخدام اختبار النسبة (Ratio Test)، تتقارب المتسلسلة $\\sum a_n$ مطلقاً إذا كانت $L$:",
+        "en": "By the Ratio Test, $\\sum a_n$ converges absolutely when:"
+       },
+       "opts": [
+        {
+         "ar": "$L > 1$",
+         "en": "$L > 1$"
+        },
+        {
+         "ar": "$L = 1$",
+         "en": "$L = 1$"
+        },
+        {
+         "ar": "$L < 1$",
+         "en": "$L < 1$"
+        },
+        {
+         "ar": "$L = \\infty$",
+         "en": "$L = \\infty$"
+        }
+       ],
+       "ans": 2,
+       "why": {
+        "ar": "في اختبار النسبة: $L < 1$ يعني تقارباً مطلقاً، $L > 1$ تباعداً، و $L = 1$ الاختبار غير حاسم.",
+        "en": "Ratio Test guarantees absolute convergence when $L < 1$."
+       }
+      },
+      {
+       "q": {
+        "ar": "المتسلسلة التوافقية (Harmonic Series) $\\sum_{n=1}^{\\infty} \\frac{1}{n}$ هي متسلسلة:",
+        "en": "The Harmonic Series $\\sum_{n=1}^{\\infty} \\frac{1}{n}$ is:"
+       },
+       "opts": [
+        {
+         "ar": "متقاربة وتساوي $1$",
+         "en": "Convergent to 1"
+        },
+        {
+         "ar": "متباعدة (Divergent)",
+         "en": "Divergent"
+        },
+        {
+         "ar": "متقاربة وتساوي $e$",
+         "en": "Convergent to e"
+        },
+        {
+         "ar": "متقاربة وتساوي $\\pi$",
+         "en": "Convergent to π"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "المتسلسلة التوافقية ($p = 1$) متباعدة رغم أن حدها العام $\\frac{1}{n} \\to 0$.",
+        "en": "The p-series with $p = 1$ diverges even though $1/n \\to 0$."
+       }
+      },
+      {
+       "q": {
+        "ar": "ما مجموع المتسلسلة الهندسية $\\sum_{n=0}^{\\infty} \\left(\\frac{1}{3}\\right)^n$ ؟",
+        "en": "What is the sum of the geometric series $\\sum_{n=0}^{\\infty} (1/3)^n$?"
+       },
+       "opts": [
+        {
+         "ar": "$\\frac{3}{2}$",
+         "en": "$\\frac{3}{2}$"
+        },
+        {
+         "ar": "$\\frac{2}{3}$",
+         "en": "$\\frac{2}{3}$"
+        },
+        {
+         "ar": "$3$",
+         "en": "$3$"
+        },
+        {
+         "ar": "$\\frac{1}{2}$",
+         "en": "$\\frac{1}{2}$"
+        }
+       ],
+       "ans": 0,
+       "why": {
+        "ar": "مجموع المتسلسلة الهندسية $\\frac{a}{1-r} = \\frac{1}{1 - 1/3} = \\frac{3}{2}$.",
+        "en": "Geometric sum $= \\frac{1}{1 - 1/3} = \\frac{3}{2}$."
+       }
+      }
+     ]
+    },
+    {
+     "id": "m2_6",
+     "title": {
+      "ar": "المشتقات الجزئية والتكامل المتعدد",
+      "en": "Partial derivatives, multiple integrals"
+     },
+     "intro": {
+      "ar": "المشتقات الجزئية ومتجه التدرج $\\nabla f$ والقيم القصوى لمتغيرين والتكامل الثنائي والقطبي.",
+      "en": "Partial derivatives, gradient vector $\\nabla f$, 2D extrema, and double/polar integrals."
+     },
+     "eq": "\\frac{\\partial f}{\\partial x},\\; \\iint_R f(x,y)\\,dA",
+     "points": [
+      {
+       "ar": "المشتقات الجزئية ومتجه التدرج $\\nabla f = \\langle f_x, f_y \\rangle$",
+       "en": "Partial derivatives & gradient $\\nabla f$"
+      },
+      {
+       "ar": "تصنيف النقاط العظمى والصغرى والسرجية",
+       "en": "2D extrema and saddle points"
+      },
+      {
+       "ar": "التكامل الثنائي بالقطبي $dA = r\\,dr\\,d\\theta$",
+       "en": "Double integrals in polar $dA = r\\,dr\\,d\\theta$"
+      }
+     ],
+     "blocks": [],
+     "tool": "",
+     "example": {
+      "q": {
+       "ar": "أوجد التدرج $\\nabla f(1, 2)$ للدالة $f(x, y) = x^2 y + 3y^2$.",
+       "en": "Find $\\nabla f(1, 2)$ for $f(x, y) = x^2 y + 3y^2$."
+      },
+      "steps": [
+       {
+        "ar": "نشتق جزئياً بالنسبة لـ $x$: $f_x = 2xy$، وعند $(1,2)$ يساوي $4$.",
+        "en": "$f_x = 2xy \\Rightarrow$ at $(1,2)$, $f_x = 4$."
+       },
+       {
+        "ar": "نشتق جزئياً بالنسبة لـ $y$: $f_y = x^2 + 6y$، وعند $(1,2)$ يساوي $13$.",
+        "en": "$f_y = x^2 + 6y \\Rightarrow$ at $(1,2)$, $f_y = 13$."
+       },
+       {
+        "ar": "إذن متجه التدرج $\\nabla f(1, 2) = \\langle 4, 13 \\rangle$.",
+        "en": "Gradient $\\nabla f(1, 2) = \\langle 4, 13 \\rangle$."
+       }
+      ]
+     },
+     "use": {
+      "ar": "توزيع الحرارة على الأسطح وحساب الكتلة والحجم.",
+      "en": "Surface heat distributions and 3D mass/flux."
+     },
+     "matlab": "[X, Y] = meshgrid(-2:0.25:2, -2:0.25:2);\nZ = X.^2 .* Y + 3*Y.^2;\nsurf(X, Y, Z); colorbar;\ntitle('z = x^2 y + 3y^2');",
+     "quiz": [
+      {
+       "q": {
+        "ar": "عند التحويل من الإحداثيات الديكارتية إلى القطبية في التكامل الثنائي، فإن $dx\\,dy =$:",
+        "en": "In polar double integrals, the area element $dx\\,dy$ becomes:"
+       },
+       "opts": [
+        {
+         "ar": "$dr\\,d\\theta$",
+         "en": "$dr\\,d\\theta$"
+        },
+        {
+         "ar": "$r\\,dr\\,d\\theta$",
+         "en": "$r\\,dr\\,d\\theta$"
+        },
+        {
+         "ar": "$r^2\\,dr\\,d\\theta$",
+         "en": "$r^2\\,dr\\,d\\theta$"
+        },
+        {
+         "ar": "$\\frac{1}{r}\\,dr\\,d\\theta$",
+         "en": "$\\frac{1}{r}\\,dr\\,d\\theta$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "محدد جاكوبي للتحويل القطبي يساوي $r$، لذا $dA = r\\,dr\\,d\\theta$.",
+        "en": "The polar Jacobian determinant is $r$, giving $dA = r\\,dr\\,d\\theta$."
+       }
+      },
+      {
+       "q": {
+        "ar": "للدالة $f(x, y) = 3x^2 y + y^3$، ما هي المشتقة الجزئية $\\frac{\\partial f}{\\partial x}$ ؟",
+        "en": "For $f(x, y) = 3x^2 y + y^3$, find $\\frac{\\partial f}{\\partial x}$:"
+       },
+       "opts": [
+        {
+         "ar": "$6xy + 3y^2$",
+         "en": "$6xy + 3y^2$"
+        },
+        {
+         "ar": "$6xy$",
+         "en": "$6xy$"
+        },
+        {
+         "ar": "$3x^2 + 3y^2$",
+         "en": "$3x^2 + 3y^2$"
+        },
+        {
+         "ar": "$6x$",
+         "en": "$6x$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "عند الاشتقاق بالنسبة لـ $x$ نعتبر $y$ ثابتاً، فتصبح مشتقة $y^3$ صفراً ويبقى $6xy$.",
+        "en": "Treating $y$ as constant, $\\partial_x(3x^2 y + y^3) = 6xy$."
+       }
+      },
+      {
+       "q": {
+        "ar": "متجه التدرج $\\nabla f(x, y)$ يشير دائماً إلى اتجاه:",
+        "en": "The gradient vector $\\nabla f(x, y)$ always points in the direction of:"
+       },
+       "opts": [
+        {
+         "ar": "أسرع تزايد للدالة $f$",
+         "en": "Steepest ascent of $f$"
+        },
+        {
+         "ar": "أسرع تناقص للدالة $f$",
+         "en": "Steepest descent of $f$"
+        },
+        {
+         "ar": "ثبات الدالة $f$",
+         "en": "Zero change"
+        },
+        {
+         "ar": "نقطة الأصل $(0,0)$",
+         "en": "The origin $(0,0)$"
+        }
+       ],
+       "ans": 0,
+       "why": {
+        "ar": "التدرج $\\nabla f$ يحدد اتجاه أقصى معدل زيادة للدالة، ولهذا نستخدم عكسه $-\\nabla J$ في تعلم الآلة لتقليل الخطأ!",
+        "en": "The gradient points toward steepest ascent (so Gradient Descent moves along $-\\nabla J$)."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "math3",
+   "name": "Math 3",
+   "sub": {
+    "ar": "معادلات وتحويلات",
+    "en": "Equations and transforms"
+   },
+   "lessons": [
+    {
+     "id": "m3_1",
+     "title": {
+      "ar": "معادلات الرتبة الأولى",
+      "en": "First-order ODEs"
+     },
+     "intro": {
+      "ar": "فصل المتغيرات، المتجانسة، التامة (Exact)، والخطية باستخدام عامل التكامل $\\mu(x)$.",
+      "en": "Separable, homogeneous, exact, integrating-factor linear, and Bernoulli ODEs."
+     },
+     "eq": "\\frac{dy}{dx} + P(x)y = Q(x)",
+     "points": [
+      {
+       "ar": "عامل التكامل $\\mu(x) = e^{\\int P(x)\\,dx}$",
+       "en": "Integrating factor $\\mu(x) = e^{\\int P(x)\\,dx}$"
+      },
+      {
+       "ar": "شرط المعادلة التامة $\\frac{\\partial M}{\\partial y} = \\frac{\\partial N}{\\partial x}$",
+       "en": "Exactness test $\\partial M/\\partial y = \\partial N/\\partial x$"
+      },
+      {
+       "ar": "تطبيقات دوائر RC/RL والتبريد الحراري",
+       "en": "RC/RL transient circuits & cooling"
+      }
+     ],
+     "blocks": [],
+     "tool": "",
+     "example": {
+      "q": {
+       "ar": "حل المعادلة $\\frac{dy}{dx} + 2y = 6$ بشرط $y(0) = 1$.",
+       "en": "Solve $\\frac{dy}{dx} + 2y = 6$ with $y(0) = 1$."
+      },
+      "steps": [
+       {
+        "ar": "عامل التكامل: $\\mu(x) = e^{\\int 2\\,dx} = e^{2x}$.",
+        "en": "Integrating factor $\\mu(x) = e^{2x}$."
+       },
+       {
+        "ar": "نضرب ونكامل: $y e^{2x} = \\int 6e^{2x}\\,dx = 3e^{2x} + C \\Rightarrow y = 3 + Ce^{-2x}$.",
+        "en": "Integrate: $y e^{2x} = 3e^{2x} + C \\Rightarrow y = 3 + C e^{-2x}$."
+       },
+       {
+        "ar": "من $y(0)=1$: $1 = 3 + C \\Rightarrow C = -2$، فالحل $y(x) = 3 - 2e^{-2x}$.",
+        "en": "From $y(0)=1 \\Rightarrow C = -2 \\Rightarrow y = 3 - 2e^{-2x}$."
+       }
+      ]
+     },
+     "use": {
+      "ar": "استجابة دوائر الشحن والتفريغ والتبريد الحراري.",
+      "en": "RC/RL transient circuit response and thermal cooling."
+     },
+     "matlab": "syms y(t)\nsol = dsolve(diff(y,t) + 2*y == 6, y(0) == 1)\nfplot(sol, [0 3], 'LineWidth', 2); grid on;",
+     "quiz": [
+      {
+       "q": {
+        "ar": "ما هو عامل التكامل $\\mu(x)$ للمعادلة الخطية $\\frac{dy}{dx} + 3y = e^x$ ؟",
+        "en": "What is the integrating factor $\\mu(x)$ for $y' + 3y = e^x$?"
+       },
+       "opts": [
+        {
+         "ar": "$e^{3x}$",
+         "en": "$e^{3x}$"
+        },
+        {
+         "ar": "$e^{-3x}$",
+         "en": "$e^{-3x}$"
+        },
+        {
+         "ar": "$3x$",
+         "en": "$3x$"
+        },
+        {
+         "ar": "$e^{x}$",
+         "en": "$e^{x}$"
+        }
+       ],
+       "ans": 0,
+       "why": {
+        "ar": "هنا $P(x) = 3$، إذن $\\mu(x) = e^{\\int 3\\,dx} = e^{3x}$.",
+        "en": "With $P(x) = 3$, $\\mu(x) = e^{\\int 3\\,dx} = e^{3x}$."
+       }
+      },
+      {
+       "q": {
+        "ar": "تكون المعادلة $M(x,y)\\,dx + N(x,y)\\,dy = 0$ تامة (Exact) إذا تحقق الشرط:",
+        "en": "The ODE $M\\,dx + N\\,dy = 0$ is Exact if:"
+       },
+       "opts": [
+        {
+         "ar": "$\\frac{\\partial M}{\\partial x} = \\frac{\\partial N}{\\partial y}$",
+         "en": "$\\frac{\\partial M}{\\partial x} = \\frac{\\partial N}{\\partial y}$"
+        },
+        {
+         "ar": "$\\frac{\\partial M}{\\partial y} = \\frac{\\partial N}{\\partial x}$",
+         "en": "$\\frac{\\partial M}{\\partial y} = \\frac{\\partial N}{\\partial x}$"
+        },
+        {
+         "ar": "$M + N = 0$",
+         "en": "$M + N = 0$"
+        },
+        {
+         "ar": "$M \\cdot N = 1$",
+         "en": "$M \\cdot N = 1$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "شرط التمام هو تساوي المشتقات المتقاطعة: $M_y = N_x$.",
+        "en": "Exactness requires $M_y = N_x$."
+       }
+      },
+      {
+       "q": {
+        "ar": "ما الحل العام للمعادلة القابلة للفصل $\\frac{dy}{dx} = 2y$ ؟",
+        "en": "What is the general solution of $\\frac{dy}{dx} = 2y$?"
+       },
+       "opts": [
+        {
+         "ar": "$y = 2x + C$",
+         "en": "$y = 2x + C$"
+        },
+        {
+         "ar": "$y = C e^{2x}$",
+         "en": "$y = C e^{2x}$"
+        },
+        {
+         "ar": "$y = C e^{-2x}$",
+         "en": "$y = C e^{-2x}$"
+        },
+        {
+         "ar": "$y = x^2 + C$",
+         "en": "$y = x^2 + C$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "بفصل المتغيرات: $\\frac{dy}{y} = 2\\,dx \\Rightarrow \\ln|y| = 2x + c \\Rightarrow y = Ce^{2x}$.",
+        "en": "Separating variables gives $\\ln|y| = 2x + c \\Rightarrow y = Ce^{2x}$."
+       }
+      }
+     ]
+    },
+    {
+     "id": "m3_2",
+     "title": {
+      "ar": "الرتب العليا والاهتزازات",
+      "en": "Higher-order, vibrations"
+     },
+     "intro": {
+      "ar": "المعادلة المميزة، الجذور الحقيقية والمكررة والمركبة، والاهتزازات المخمدة والرنين.",
+      "en": "Characteristic roots, undetermined coefficients, and damped harmonic vibrations."
+     },
+     "eq": "ay'' + by' + cy = g(x)",
+     "points": [
+      {
+       "ar": "الجذور الحقيقية والمكررة والمركبة المترافقة",
+       "en": "Real, repeated, and complex conjugate roots"
+      },
+      {
+       "ar": "طريقة المعاملات غير المعينة للحل الخاص $y_p$",
+       "en": "Undetermined coefficients for $y_p$"
+      },
+      {
+       "ar": "تحليل الرنين والاهتزاز الميكانيكي ودوائر RLC",
+       "en": "Damped harmonic motion and resonance"
+      }
+     ],
+     "blocks": [],
+     "tool": "period",
+     "example": {
+      "q": {
+       "ar": "أوجد الحل العام للمعادلة $y'' + 4y' + 4y = 0$.",
+       "en": "Find the general solution of $y'' + 4y' + 4y = 0$."
+      },
+      "steps": [
+       {
+        "ar": "المعادلة المميزة: $r^2 + 4r + 4 = 0$.",
+        "en": "Characteristic eq: $r^2 + 4r + 4 = 0$."
+       },
+       {
+        "ar": "بالتحليل $(r + 2)^2 = 0 \\Rightarrow$ جذر حقيقي مكرر $r_1 = r_2 = -2$.",
+        "en": "Repeated root $r = -2$."
+       },
+       {
+        "ar": "الحل العام هو $y(x) = (C_1 + C_2 x)e^{-2x}$.",
+        "en": "General solution: $y(x) = (C_1 + C_2 x)e^{-2x}$."
+       }
+      ]
+     },
+     "use": {
+      "ar": "تحليل الاهتزازات الميكانيكية ودوائر RLC الرنينية.",
+      "en": "Mechanical vibrations and RLC resonant circuits."
+     },
+     "matlab": "syms y(t)\nDy = diff(y, t);\nsol = dsolve(diff(y,t,2) + 2*Dy + 5*y == 0, [y(0)==1, Dy(0)==0])\nfplot(sol, [0 5], 'LineWidth', 2); grid on;",
+     "quiz": [
+      {
+       "q": {
+        "ar": "المعادلة $y'' + 9y = 0$ لها حل عام على الصورة:",
+        "en": "The ODE $y'' + 9y = 0$ has general solution:"
+       },
+       "opts": [
+        {
+         "ar": "$C_1 e^{3x} + C_2 e^{-3x}$",
+         "en": "$C_1 e^{3x} + C_2 e^{-3x}$"
+        },
+        {
+         "ar": "$C_1 \\cos(3x) + C_2 \\sin(3x)$",
+         "en": "$C_1 \\cos(3x) + C_2 \\sin(3x)$"
+        },
+        {
+         "ar": "$(C_1 + C_2 x)e^{-3x}$",
+         "en": "$(C_1 + C_2 x)e^{-3x}$"
+        },
+        {
+         "ar": "$C_1 \\cos(9x) + C_2 \\sin(9x)$",
+         "en": "$C_1 \\cos(9x) + C_2 \\sin(9x)$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "المعادلة المميزة $r^2 + 9 = 0 \\Rightarrow r = \\pm 3i$، وهي جذور تخيلية بحتة تعطي $\\cos(3x)$ و $\\sin(3x)$.",
+        "en": "Characteristic roots $r = \\pm 3i$ yield $C_1\\cos(3x) + C_2\\sin(3x)$."
+       }
+      },
+      {
+       "q": {
+        "ar": "إذا كانت جذور المعادلة المميزة مكررة $r_1 = r_2 = -2$، فالحل العام هو:",
+        "en": "If characteristic roots are repeated $r_1 = r_2 = -2$, the general solution is:"
+       },
+       "opts": [
+        {
+         "ar": "$C_1 e^{-2x} + C_2 e^{2x}$",
+         "en": "$C_1 e^{-2x} + C_2 e^{2x}$"
+        },
+        {
+         "ar": "$(C_1 + C_2 x) e^{-2x}$",
+         "en": "$(C_1 + C_2 x) e^{-2x}$"
+        },
+        {
+         "ar": "$C_1 \\cos(2x) + C_2 \\sin(2x)$",
+         "en": "$C_1 \\cos(2x) + C_2 \\sin(2x)$"
+        },
+        {
+         "ar": "$C_1 x^2 e^{-2x}$",
+         "en": "$C_1 x^2 e^{-2x}$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "عند تكرار الجذر الحقيقي نضرب الحل الثاني في $x$ لضمان الاستقلال الخطي: $(C_1 + C_2 x)e^{-2x}$.",
+        "en": "Repeated real root $r=-2$ gives $(C_1 + C_2 x)e^{-2x}$."
+       }
+      },
+      {
+       "q": {
+        "ar": "في نظام مهتز مخمد، إذا كانت الجذور $r = -1 \\pm 2i$ فإن سلوك النظام يكون:",
+        "en": "If characteristic roots are $r = -1 \\pm 2i$, the system exhibits:"
+       },
+       "opts": [
+        {
+         "ar": "اهتزازاً مخمداً يتلاشى مع الزمن",
+         "en": "Damped oscillation decaying over time"
+        },
+        {
+         "ar": "نمواً أسيّاً غير مستقر",
+         "en": "Unstable exponential growth"
+        },
+        {
+         "ar": "تذبذباً دائماً بدون إخماد",
+         "en": "Undamped oscillation"
+        },
+        {
+         "ar": "حركة خطية مستقيمة",
+         "en": "Linear motion"
+        }
+       ],
+       "ans": 0,
+       "why": {
+        "ar": "الجزء الحقيقي السالب ($-1$) يعطي العامل $e^{-t}$ الذي يخمد التذبذب الجيبي $\\cos(2t), \\sin(2t)$.",
+        "en": "Negative real part gives $e^{-t}$ decay multiplying the $\\cos(2t), \\sin(2t)$ oscillation."
+       }
+      }
+     ]
+    },
+    {
+     "id": "m3_3",
+     "title": {
+      "ar": "لابلاس ومعكوسه",
+      "en": "Laplace and inverse"
+     },
+     "intro": {
+      "ar": "خواص الإزاحة، دالة الخطوة الأحادية وديراك، وتحويل المعادلات التفاضلية إلى جبرية.",
+      "en": "Shifting theorems, unit step/impulse functions, and algebraic IVP solving."
+     },
+     "eq": "\\mathcal{L}\\{f(t)\\} = \\int_0^\\infty e^{-st}f(t)\\,dt",
+     "points": [
+      {
+       "ar": "تحويل المشتقات إلى معادلات جبرية في $s$",
+       "en": "Converting ODEs to algebraic equations in $s$"
+      },
+      {
+       "ar": "إيجاد لابلاس العكسي بالكسور الجزئية",
+       "en": "Inverse Laplace via partial fractions"
+      },
+      {
+       "ar": "دوال الانتقال $H(s)$ في أنظمة التحكم",
+       "en": "Transfer functions $H(s)$ in control systems"
+      }
+     ],
+     "blocks": [],
+     "tool": "",
+     "example": {
+      "q": {
+       "ar": "أوجد تحويل لابلاس للدالة $f(t) = e^{-3t}\\sin(2t)$.",
+       "en": "Find the Laplace transform of $f(t) = e^{-3t}\\sin(2t)$."
+      },
+      "steps": [
+       {
+        "ar": "نعلم أن $\\mathcal{L}\\{\\sin(2t)\\} = \\frac{2}{s^2 + 4}$.",
+        "en": "Recall $\\mathcal{L}\\{\\sin(2t)\\} = \\frac{2}{s^2 + 4}$."
+       },
+       {
+        "ar": "بخاصية الإزاحة الأولى نستبدل $s \\to s + 3$ بسبب الضرب في $e^{-3t}$.",
+        "en": "Apply First Shifting Theorem ($s \\to s + 3$)."
+       },
+       {
+        "ar": "الناتج: $F(s) = \\frac{2}{(s + 3)^2 + 4}$.",
+        "en": "Result: $F(s) = \\frac{2}{(s + 3)^2 + 4}$."
+       }
+      ]
+     },
+     "use": {
+      "ar": "تصميم أنظمة التحكم الآلي ومعالجة الإشارات.",
+      "en": "Automatic control systems and transfer functions."
+     },
+     "matlab": "syms t s\nF = laplace(exp(-3*t)*sin(2*t), t, s)",
+     "quiz": [
+      {
+       "q": {
+        "ar": "ما هو تحويل لابلاس للدالة $f(t) = e^{at}$ ؟",
+        "en": "What is the Laplace transform of $f(t) = e^{at}$?"
+       },
+       "opts": [
+        {
+         "ar": "$\\frac{1}{s + a}$",
+         "en": "$\\frac{1}{s + a}$"
+        },
+        {
+         "ar": "$\\frac{1}{s - a}$",
+         "en": "$\\frac{1}{s - a}$"
+        },
+        {
+         "ar": "$\\frac{a}{s^2 + a^2}$",
+         "en": "$\\frac{a}{s^2 + a^2}$"
+        },
+        {
+         "ar": "$\\frac{s}{s^2 - a^2}$",
+         "en": "$\\frac{s}{s^2 - a^2}$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "بالتعريف: $\\int_0^\\infty e^{-(s-a)t}\\,dt = \\frac{1}{s - a}$ بشرط $s > a$.",
+        "en": "By definition $\\mathcal{L}\\{e^{at}\\} = \\frac{1}{s - a}$ for $s > a$."
+       }
+      },
+      {
+       "q": {
+        "ar": "ما هو تحويل لابلاس للدالة $f(t) = \\cos(4t)$ ؟",
+        "en": "Find $\\mathcal{L}\\{\\cos(4t)\\}$:"
+       },
+       "opts": [
+        {
+         "ar": "$\\frac{4}{s^2 + 16}$",
+         "en": "$\\frac{4}{s^2 + 16}$"
+        },
+        {
+         "ar": "$\\frac{s}{s^2 + 16}$",
+         "en": "$\\frac{s}{s^2 + 16}$"
+        },
+        {
+         "ar": "$\\frac{s}{s^2 - 16}$",
+         "en": "$\\frac{s}{s^2 - 16}$"
+        },
+        {
+         "ar": "$\\frac{1}{s - 4}$",
+         "en": "$\\frac{1}{s - 4}$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "تحويل $\\cos(\\omega t)$ هو $\\frac{s}{s^2 + \\omega^2} = \\frac{s}{s^2 + 16}$.",
+        "en": "$\\mathcal{L}\\{\\cos(\\omega t)\\} = \\frac{s}{s^2 + \\omega^2} = \\frac{s}{s^2 + 16}$."
+       }
+      },
+      {
+       "q": {
+        "ar": "ما هو تحويل لابلاس العكسي $\\mathcal{L}^{-1}\\left\\{\\frac{6}{s^4}\\right\\}$ ؟",
+        "en": "Find the inverse Laplace transform $\\mathcal{L}^{-1}\\{6/s^4\\}$:"
+       },
+       "opts": [
+        {
+         "ar": "$t^4$",
+         "en": "$t^4$"
+        },
+        {
+         "ar": "$t^3$",
+         "en": "$t^3$"
+        },
+        {
+         "ar": "$6t^3$",
+         "en": "$6t^3$"
+        },
+        {
+         "ar": "$3t^2$",
+         "en": "$3t^2$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "لأن $\\mathcal{L}\\{t^n\\} = \\frac{n!}{s^{n+1}}$، وبما أن $3! = 6$ فإن الناتج هو $t^3$.",
+        "en": "Since $\\mathcal{L}\\{t^3\\} = \\frac{3!}{s^4} = \\frac{6}{s^4}$, the inverse is $t^3$."
+       }
+      }
+     ]
+    },
+    {
+     "id": "m3_4",
+     "title": {
+      "ar": "متسلسلات فورييه",
+      "en": "Fourier series"
+     },
+     "intro": {
+      "ar": "تمثيل الإشارات الدورية بمجموع موجات جيبية وجيب تمام مع استغلال التماثل الزوجي والفردي.",
+      "en": "Periodic signal decomposition, Euler coefficients, and even/odd symmetry."
+     },
+     "eq": "f(x) = \\frac{a_0}{2} + \\sum (a_n\\cos + b_n\\sin)",
+     "points": [
+      {
+       "ar": "معادلات أويلر لحساب $a_0, a_n, b_n$",
+       "en": "Euler formulas for $a_0, a_n, b_n$"
+      },
+      {
+       "ar": "استغلال التماثل الفردي والزوجي لتبسيط الحل",
+       "en": "Even/odd symmetry shortcuts"
+      },
+      {
+       "ar": "تحليل التوافقيات والطيف الترددي",
+       "en": "Harmonics and frequency spectra"
+      }
+     ],
+     "blocks": [],
+     "tool": "fourier",
+     "example": {
+      "q": {
+       "ar": "ما هي قيمة $a_0$ و $a_n$ للدالة الفردية $f(x) = x$ على $(-\\pi, \\pi)$؟",
+       "en": "What are $a_0$ and $a_n$ for the odd function $f(x) = x$ on $(-\\pi, \\pi)$?"
+      },
+      "steps": [
+       {
+        "ar": "الدالة $f(x) = x$ فردية لأن $f(-x) = -f(x)$.",
+        "en": "$f(x) = x$ is odd on $(-\\pi, \\pi)$."
+       },
+       {
+        "ar": "حاصل ضرب دالة فردية في $\\cos(nx)$ (زوجية) هو دالة فردية تكاملها $= 0$.",
+        "en": "$f(x)\\cos(nx)$ is odd $\\Rightarrow$ integrals vanish."
+       },
+       {
+        "ar": "إذن $a_0 = 0$ و $a_n = 0$، ونحسب فقط $b_n = \\frac{2(-1)^{n+1}}{n}$.",
+        "en": "Thus $a_0 = a_n = 0$; only $b_n = \\frac{2(-1)^{n+1}}{n}$ remains."
+       }
+      ]
+     },
+     "use": {
+      "ar": "معالجة الصوت والاتصالات وتحليل توافقيات الشبكات.",
+      "en": "Audio/communications processing and power harmonics."
+     },
+     "matlab": "t = linspace(0, 2*pi, 400);\ny = zeros(size(t));\nfor k = 1:2:11\n    y = y + (4/(pi*k))*sin(k*t);\nend\nplot(t, y, 'LineWidth', 2); grid on;\ntitle('Fourier Square Wave');",
+     "quiz": [
+      {
+       "q": {
+        "ar": "إذا كانت الدالة $f(x)$ زوجية على $(-L, L)$، فإن متسلسلة فورييه لها تحتوي فقط على:",
+        "en": "For an even function on $(-L, L)$, its Fourier series contains only:"
+       },
+       "opts": [
+        {
+         "ar": "حدود $\\sin$ فقط ($b_n$)",
+         "en": "Sine terms only ($b_n$)"
+        },
+        {
+         "ar": "الثابت وحدود $\\cos$ فقط ($a_0, a_n$)",
+         "en": "Constant & cosine terms only ($a_0, a_n$)"
+        },
+        {
+         "ar": "صفر دائماً",
+         "en": "Always zero"
+        },
+        {
+         "ar": "حدود أسيّة فقط",
+         "en": "Exponential terms only"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "للدوال الزوجية تنعدم جميع معاملات $b_n = 0$ وتبقى فقط $a_0$ ومعاملات $\\cos$ ($a_n$).",
+        "en": "All sine coefficients $b_n$ vanish for even functions, leaving $a_0$ and $a_n$."
+       }
+      },
+      {
+       "q": {
+        "ar": "عند زيادة عدد التوافقيات $N$ في متسلسلة فورييه لموجة مربعة، فإن التقريب:",
+        "en": "As the number of harmonics $N$ increases for a square wave:"
+       },
+       "opts": [
+        {
+         "ar": "يبتعد عن الموجة المربعة",
+         "en": "Diverges away"
+        },
+        {
+         "ar": "يقترب بدقة أكبر من الموجة المربعة مع ظاهرة جيبس عند القفزات",
+         "en": "Converges closer to the square wave with Gibbs overshoot at jumps"
+        },
+        {
+         "ar": "يتحول لخط مستقيم",
+         "en": "Becomes flat"
+        },
+        {
+         "ar": "يصبح صفراً",
+         "en": "Becomes zero"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "كلما زادت التوافقيات اقترب المجموع من الشكل المربع وتظهر قفزة صغيرة عند نقاط عدم الاتصال (Gibbs Phenomenon).",
+        "en": "More harmonics refine the square wave while exhibiting Gibbs overshoot near jumps."
+       }
+      },
+      {
+       "q": {
+        "ar": "قيمة المعامل $a_0$ في متسلسلة فورييه تمثّل فيزيائياً:",
+        "en": "Physically, $\\frac{a_0}{2}$ in a Fourier series represents:"
+       },
+       "opts": [
+        {
+         "ar": "التردد الأعلى",
+         "en": "Highest frequency"
+        },
+        {
+         "ar": "القيمة المتوسطة (DC Component) للإشارة",
+         "en": "Average (DC component) of the signal"
+        },
+        {
+         "ar": "المشتقة الأولى",
+         "en": "First derivative"
+        },
+        {
+         "ar": "طور الموجة",
+         "en": "Phase shift"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "المقدار $\\frac{a_0}{2} = \\frac{1}{2L}\\int_{-L}^L f(x)\\,dx$ هو متوسط قيمة الإشارة خلال دورة كاملة.",
+        "en": "$a_0/2$ is the mean (DC offset) of the periodic signal over one period."
+       }
+      }
+     ]
+    },
+    {
+     "id": "m3_5",
+     "title": {
+      "ar": "الحرارة والموجة (PDE)",
+      "en": "Heat and wave PDEs"
+     },
+     "intro": {
+      "ar": "طريقة فصل المتغيرات لحل معادلة الحرارة والموجة ولابلاس مع الشروط الحدية.",
+      "en": "Separation of variables for 1D Heat, 1D Wave, and 2D Laplace PDEs."
+     },
+     "eq": "u_t = k u_{xx},\\; u_{tt} = c^2 u_{xx}",
+     "points": [
+      {
+       "ar": "فرض فصل المتغيرات $u(x,t) = X(x)T(t)$",
+       "en": "Separation ansatz $u(x,t) = X(x)T(t)$"
+      },
+      {
+       "ar": "إيجاد القيم الذاتية $\\lambda_n$ من الشروط الحدية",
+       "en": "Eigenvalues $\\lambda_n$ from boundary conditions"
+      },
+      {
+       "ar": "تركيب الحل العام باستخدام متسلسلة فورييه",
+       "en": "Superposition via Fourier series"
+      }
+     ],
+     "blocks": [],
+     "tool": "",
+     "example": {
+      "q": {
+       "ar": "طبّق فصل المتغيرات على معادلة الحرارة $u_t = k u_{xx}$.",
+       "en": "Apply separation of variables to $u_t = k u_{xx}$."
+      },
+      "steps": [
+       {
+        "ar": "نفرض $u(x,t) = X(x)T(t)$ ونعوّض: $X T' = k X'' T$.",
+        "en": "Substitute $u = X(x)T(t) \\Rightarrow X T' = k X'' T$."
+       },
+       {
+        "ar": "نقسم على $k X T$: $\\frac{T'}{kT} = \\frac{X''}{X} = -\\lambda$.",
+        "en": "Separate: $\\frac{T'}{kT} = \\frac{X''}{X} = -\\lambda$."
+       },
+       {
+        "ar": "نحصل على معادلتين عاديتين: $X'' + \\lambda X = 0$ و $T' + k\\lambda T = 0$.",
+        "en": "Yields two ODEs: $X'' + \\lambda X = 0$ and $T' + k\\lambda T = 0$."
+       }
+      ]
+     },
+     "use": {
+      "ar": "انتقال الحرارة في الأجسام وانتشار الموجات الكهرومغناطيسية.",
+      "en": "Heat conduction and electromagnetic wave propagation."
+     },
+     "matlab": "[X, T] = meshgrid(0:0.15:pi, 0:0.1:1.5);\nU = exp(-T) .* sin(X);\nsurf(X, T, U); colorbar;\ntitle('1D Heat Decay u(x,t) = e^{-t} sin(x)');",
+     "quiz": [
+      {
+       "q": {
+        "ar": "المعادلة التفاضلية الجزئية $u_t = k u_{xx}$ تصف ظاهرة:",
+        "en": "The PDE $u_t = k u_{xx}$ models:"
+       },
+       "opts": [
+        {
+         "ar": "اهتزاز الوتر (Wave Equation)",
+         "en": "Vibrating string (Wave)"
+        },
+        {
+         "ar": "انتقال الحرارة (Heat Equation)",
+         "en": "Heat conduction (Heat)"
+        },
+        {
+         "ar": "الجهد المستقر (Laplace)",
+         "en": "Steady potential (Laplace)"
+        },
+        {
+         "ar": "دائرة مقاومة ثابتة",
+         "en": "Static resistor"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "وجود المشتقة الأولى بالنسبة للزمن $u_t$ مع الثانية للمكان $u_{xx}$ يميّز معادلة انتشار الحرارة.",
+        "en": "First time derivative $u_t$ proportional to $u_{xx}$ is the 1D Heat Equation."
+       }
+      },
+      {
+       "q": {
+        "ar": "معادلة لابلاس في بُعدين (للحالة المستقرة) هي:",
+        "en": "The 2D Laplace equation (steady-state) is:"
+       },
+       "opts": [
+        {
+         "ar": "$u_{xx} + u_{yy} = 0$",
+         "en": "$u_{xx} + u_{yy} = 0$"
+        },
+        {
+         "ar": "$u_{tt} = c^2 u_{xx}$",
+         "en": "$u_{tt} = c^2 u_{xx}$"
+        },
+        {
+         "ar": "$u_t = k u_{xx}$",
+         "en": "$u_t = k u_{xx}$"
+        },
+        {
+         "ar": "$u_x + u_y = 1$",
+         "en": "$u_x + u_y = 1$"
+        }
+       ],
+       "ans": 0,
+       "why": {
+        "ar": "معادلة لابلاس هي $\\nabla^2 u = u_{xx} + u_{yy} = 0$ وتصف توزيع الحرارة أو الجهد الكهربائي المستقر.",
+        "en": "Laplace's equation is $u_{xx} + u_{yy} = 0$."
+       }
+      },
+      {
+       "q": {
+        "ar": "في طريقة فصل المتغيرات لحل $u(x, t)$ نفرض أن الحل على صورة:",
+        "en": "In separation of variables, we assume the solution has the form:"
+       },
+       "opts": [
+        {
+         "ar": "$u(x,t) = X(x) + T(t)$",
+         "en": "$u(x,t) = X(x) + T(t)$"
+        },
+        {
+         "ar": "$u(x,t) = X(x) \\cdot T(t)$",
+         "en": "$u(x,t) = X(x) \\cdot T(t)$"
+        },
+        {
+         "ar": "$u(x,t) = X(x) / T(t)$",
+         "en": "$u(x,t) = X(x) / T(t)$"
+        },
+        {
+         "ar": "$u(x,t) = x \\cdot t$",
+         "en": "$u(x,t) = x \\cdot t$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "نفرض حاصل ضرب دالتين مستقلتين $u(x,t) = X(x)T(t)$ لفصل معادلة PDE إلى معادلتين عاديتين.",
+        "en": "The product ansatz $u(x,t) = X(x)T(t)$ separates the PDE into two ODEs."
+       }
+      }
+     ]
+    },
+    {
+     "id": "m3_6",
+     "title": {
+      "ar": "المتجهات والتحليل المركب",
+      "en": "Vector and complex analysis"
+     },
+     "intro": {
+      "ar": "التباعد والدوران، نظريات جاوس وستوكس، ومعادلات كوشي-ريمان والرواسب.",
+      "en": "Divergence, curl, Gauss/Stokes theorems, Cauchy-Riemann, and residues."
+     },
+     "eq": "\\nabla \\cdot F,\\; \\nabla \\times F,\\; \\oint f(z)\\,dz",
+     "points": [
+      {
+       "ar": "حساب التباعد $\\nabla \\cdot F$ والدوران $\\nabla \\times F$",
+       "en": "Divergence $\\nabla \\cdot F$ and Curl $\\nabla \\times F$"
+      },
+      {
+       "ar": "معادلات كوشي-ريمان $u_x = v_y,\\; u_y = -v_x$",
+       "en": "Cauchy-Riemann equations"
+      },
+      {
+       "ar": "نظرية كوشي للتكامل والرواسب",
+       "en": "Cauchy integral & Residue theorem"
+      }
+     ],
+     "blocks": [],
+     "tool": "",
+     "example": {
+      "q": {
+       "ar": "احسب التباعد $\\nabla \\cdot F$ للمجال $F = \\langle x^2, yz, z^2 \\rangle$ عند $(1, 2, 3)$.",
+       "en": "Compute $\\nabla \\cdot F$ for $F = \\langle x^2, yz, z^2 \\rangle$ at $(1, 2, 3)$."
+      },
+      "steps": [
+       {
+        "ar": "$\\nabla \\cdot F = \\frac{\\partial(x^2)}{\\partial x} + \\frac{\\partial(yz)}{\\partial y} + \\frac{\\partial(z^2)}{\\partial z}$.",
+        "en": "$\\nabla \\cdot F = \\partial_x(x^2) + \\partial_y(yz) + \\partial_z(z^2)$."
+       },
+       {
+        "ar": "نشتق كل مركبة: $2x + z + 2z = 2x + 3z$.",
+        "en": "Differentiate: $2x + z + 2z = 2x + 3z$."
+       },
+       {
+        "ar": "بالتعويض عند $(1, 2, 3)$: $2(1) + 3(3) = 11$.",
+        "en": "At $(1, 2, 3)$: $2(1) + 3(3) = 11$."
+       }
+      ]
+     },
+     "use": {
+      "ar": "معادلات ماكسويل في الكهرومغناطيسية وميكانيكا الموائع.",
+      "en": "Maxwell's equations and fluid dynamics."
+     },
+     "matlab": "x = 1; y = 2; z = 3;\ndivF = 2*x + 3*z",
+     "quiz": [
+      {
+       "q": {
+        "ar": "للدالة التحليلية $f(z) = u(x,y) + i v(x,y)$، معادلتا كوشي-ريمان هما:",
+        "en": "For an analytic function $f(z) = u + iv$, the Cauchy-Riemann equations are:"
+       },
+       "opts": [
+        {
+         "ar": "$u_x = v_y,\\; u_y = -v_x$",
+         "en": "$u_x = v_y,\\; u_y = -v_x$"
+        },
+        {
+         "ar": "$u_x = -v_y,\\; u_y = v_x$",
+         "en": "$u_x = -v_y,\\; u_y = v_x$"
+        },
+        {
+         "ar": "$u_x = u_y,\\; v_x = v_y$",
+         "en": "$u_x = u_y,\\; v_x = v_y$"
+        },
+        {
+         "ar": "$u_{xx} = v_{yy}$",
+         "en": "$u_{xx} = v_{yy}$"
+        }
+       ],
+       "ans": 0,
+       "why": {
+        "ar": "الشرط الضروري لتحليلية الدالة المركبة هو $u_x = v_y$ و $u_y = -v_x$.",
+        "en": "Cauchy-Riemann conditions: $u_x = v_y$ and $u_y = -v_x$."
+       }
+      },
+      {
+       "q": {
+        "ar": "إذا كان المجال المتجهي $F$ محافظاً (Conservative)، فإن دورانه $\\nabla \\times F$ يساوي:",
+        "en": "If a vector field $F$ is conservative, then its curl $\\nabla \\times F$ equals:"
+       },
+       "opts": [
+        {
+         "ar": "$1$",
+         "en": "$1$"
+        },
+        {
+         "ar": "$\\vec{0}$ (المتجه الصفري)",
+         "en": "$\\vec{0}$ (the zero vector)"
+        },
+        {
+         "ar": "$\\infty$",
+         "en": "$\\infty$"
+        },
+        {
+         "ar": "$\\nabla \\cdot F$",
+         "en": "$\\nabla \\cdot F$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "أي مجال محافظ يكتب كـ $F = \\nabla \\phi$، ودوران التدرج يساوي دائماً المتجه الصفري $\\nabla \\times (\\nabla \\phi) = \\vec{0}$.",
+        "en": "The curl of any gradient field is identically zero."
+       }
+      },
+      {
+       "q": {
+        "ar": "بموجب نظرية كوشي للرواسب، التكامل المغلق $\\oint_C \\frac{1}{z}\\,dz$ حول دائرة الوحدة يساوي:",
+        "en": "By Cauchy's Residue Theorem, $\\oint_C \\frac{1}{z}\\,dz$ around the unit circle equals:"
+       },
+       "opts": [
+        {
+         "ar": "$0$",
+         "en": "$0$"
+        },
+        {
+         "ar": "$2\\pi i$",
+         "en": "$2\\pi i$"
+        },
+        {
+         "ar": "$\\pi$",
+         "en": "$\\pi$"
+        },
+        {
+         "ar": "$1$",
+         "en": "$1$"
+        }
+       ],
+       "ans": 1,
+       "why": {
+        "ar": "الراسب عند القطب $z = 0$ يساوي $1$، ومن ثم يكون التكامل $= 2\\pi i \\cdot \\text{Res} = 2\\pi i$.",
+        "en": "The residue at $z=0$ is $1$, so the contour integral equals $2\\pi i$."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

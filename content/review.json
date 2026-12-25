@@ -1,0 +1,372 @@
+{
+ "cards": [
+  {
+   "cat": "math1",
+   "front": {
+    "ar": "قاعدة لوبيتال (L'Hôpital)",
+    "en": "L'Hôpital's Rule"
+   },
+   "eq": "\\lim \\frac{f(x)}{g(x)} = \\lim \\frac{f'(x)}{g'(x)}",
+   "back": {
+    "ar": "تُستخدم عند الصور غير المعينة $0/0$ أو $\\infty/\\infty$",
+    "en": "Applies to $0/0$ or $\\infty/\\infty$ indeterminate forms"
+   }
+  },
+  {
+   "cat": "math1",
+   "front": {
+    "ar": "متسلسلة ماكلورين لـ $e^x$",
+    "en": "Maclaurin Series of $e^x$"
+   },
+   "eq": "e^x = 1 + x + \\frac{x^2}{2!} + \\frac{x^3}{3!} + \\cdots",
+   "back": {
+    "ar": "متقاربة لكل قيم $x$ الحقيقية",
+    "en": "Converges for all real $x$"
+   }
+  },
+  {
+   "cat": "math1",
+   "front": {
+    "ar": "صيغة أويلر للأعداد المركبة",
+    "en": "Euler's Complex Formula"
+   },
+   "eq": "e^{i\\theta} = \\cos\\theta + i\\sin\\theta",
+   "back": {
+    "ar": "تربط الأس المركب بالموجات الدائرية",
+    "en": "Links complex exponentials to trig waves"
+   }
+  },
+  {
+   "cat": "math2",
+   "front": {
+    "ar": "التكامل بالتجزيء",
+    "en": "Integration by Parts"
+   },
+   "eq": "\\int u\\,dv = uv - \\int v\\,du",
+   "back": {
+    "ar": "اختر $u$ حسب أولوية LIATE",
+    "en": "Pick $u$ using LIATE priority"
+   }
+  },
+  {
+   "cat": "math2",
+   "front": {
+    "ar": "حجم الدوران (الأقراص)",
+    "en": "Volume of Revolution (Disk)"
+   },
+   "eq": "V = \\pi \\int_a^b [f(x)]^2\\,dx",
+   "back": {
+    "ar": "للدوران حول محور $X$ بدون فجوة",
+    "en": "Solid rotation around the X-axis"
+   }
+  },
+  {
+   "cat": "math2",
+   "front": {
+    "ar": "المساحة في الإحداثيات القطبية",
+    "en": "Polar Area Formula"
+   },
+   "eq": "A = \\frac{1}{2}\\int_\\alpha^\\beta [r(\\theta)]^2\\,d\\theta",
+   "back": {
+    "ar": "لمنحنيات القلبية والوردة القطبية",
+    "en": "For cardioids, roses, and polar loops"
+   }
+  },
+  {
+   "cat": "math3",
+   "front": {
+    "ar": "عامل التكامل للـ ODE الخطية",
+    "en": "Linear ODE Integrating Factor"
+   },
+   "eq": "\\mu(x) = e^{\\int P(x)\\,dx}",
+   "back": {
+    "ar": "للمعادلة $y' + P(x)y = Q(x)$",
+    "en": "Solves $y' + P(x)y = Q(x)$"
+   }
+  },
+  {
+   "cat": "math3",
+   "front": {
+    "ar": "تحويل لابلاس لـ $\\sin(\\omega t)$",
+    "en": "Laplace Transform of $\\sin(\\omega t)$"
+   },
+   "eq": "\\mathcal{L}\\{\\sin(\\omega t)\\} = \\frac{\\omega}{s^2 + \\omega^2}",
+   "back": {
+    "ar": "ولـ $\\cos(\\omega t)$ يصبح البسط $s$",
+    "en": "For $\\cos(\\omega t)$, numerator becomes $s$"
+   }
+  },
+  {
+   "cat": "math3",
+   "front": {
+    "ar": "لابلاس للمشتقة الثانية",
+    "en": "Laplace of 2nd Derivative"
+   },
+   "eq": "\\mathcal{L}\\{y''\\} = s^2 Y(s) - s y(0) - y'(0)",
+   "back": {
+    "ar": "يحوّل المعادلة التفاضلية لمعادلة جبرية",
+    "en": "Turns 2nd-order IVPs into algebra"
+   }
+  },
+  {
+   "cat": "tech",
+   "front": {
+    "ar": "قاعدة بايز في الذكاء الاصطناعي",
+    "en": "Bayes' Theorem (AI)"
+   },
+   "eq": "P(H|E) = \\frac{P(E|H)P(H)}{P(E)}",
+   "back": {
+    "ar": "تحديث الاحتمال البعدي بعد ظهور الدليل",
+    "en": "Updates posterior belief given evidence"
+   }
+  },
+  {
+   "cat": "tech",
+   "front": {
+    "ar": "خطوة الانحدار التدريجي (ML)",
+    "en": "Gradient Descent Update (ML)"
+   },
+   "eq": "\\theta_{t+1} = \\theta_t - \\eta \\nabla J(\\theta_t)",
+   "back": {
+    "ar": "تحديث الأوزان عكس اتجاه التدرج لتقليل الخطأ",
+    "en": "Updates weights opposite the gradient"
+   }
+  },
+  {
+   "cat": "tech",
+   "front": {
+    "ar": "تشفير وفك تشفير RSA",
+    "en": "RSA Encryption & Decryption"
+   },
+   "eq": "c \\equiv m^e \\pmod n,\\; m \\equiv c^d \\pmod n",
+   "back": {
+    "ar": "حيث $ed \\equiv 1 \\pmod{\\varphi(n)}$ و $n = pq$",
+    "en": "Where $ed \\equiv 1 \\pmod{\\varphi(n)}$ and $n = pq$"
+   }
+  }
+ ],
+ "tables": [
+  {
+   "title": {
+    "ar": "المشتقات",
+    "en": "Derivatives"
+   },
+   "rows": [
+    {
+     "fn": "x^n",
+     "res": "n x^{n-1}",
+     "note": {
+      "ar": "قاعدة القوة (Power Rule)",
+      "en": "Power Rule"
+     },
+     "try": "x^3"
+    },
+    {
+     "fn": "\\sin(x)",
+     "res": "\\cos(x)",
+     "note": {
+      "ar": "مشتقة الجيب = جيب التمام",
+      "en": "Sine to Cosine"
+     },
+     "try": "sin(x)"
+    },
+    {
+     "fn": "\\cos(x)",
+     "res": "-\\sin(x)",
+     "note": {
+      "ar": "تذكر الإشارة السالبة!",
+      "en": "Watch the minus sign"
+     },
+     "try": "cos(x)"
+    },
+    {
+     "fn": "\\tan(x)",
+     "res": "\\sec^2(x)",
+     "note": {
+      "ar": "تساوي $\\frac{1}{\\cos^2(x)}$",
+      "en": "Equals $1/\\cos^2(x)$"
+     },
+     "try": "tan(x)"
+    },
+    {
+     "fn": "e^{kx}",
+     "res": "k e^{kx}",
+     "note": {
+      "ar": "الدالة الأسية تحافظ على شكلها",
+      "en": "Exponential keeps its form"
+     },
+     "try": "exp(2*x)"
+    },
+    {
+     "fn": "\\ln(x)",
+     "res": "\\frac{1}{x}",
+     "note": {
+      "ar": "بشرط $x > 0$",
+      "en": "For $x > 0$"
+     },
+     "try": "ln(x^2+1)"
+    },
+    {
+     "fn": "\\sqrt{x}",
+     "res": "\\frac{1}{2\\sqrt{x}}",
+     "note": {
+      "ar": "مشتقة الجذر = مشتقة ما بداخله / 2 الجذر",
+      "en": "Half reciprocal root"
+     },
+     "try": "sqrt(x^2+4)"
+    },
+    {
+     "fn": "u(x)\\cdot v(x)",
+     "res": "u'v + u v'",
+     "note": {
+      "ar": "قاعدة حاصل الضرب",
+      "en": "Product Rule"
+     },
+     "try": "x^2*sin(x)"
+    },
+    {
+     "fn": "\\frac{u(x)}{v(x)}",
+     "res": "\\frac{u'v - u v'}{v^2}",
+     "note": {
+      "ar": "قاعدة القسمة",
+      "en": "Quotient Rule"
+     },
+     "try": "sin(x)/x"
+    }
+   ]
+  },
+  {
+   "title": {
+    "ar": "التكاملات",
+    "en": "Integrals"
+   },
+   "rows": [
+    {
+     "fn": "\\int x^n\\,dx",
+     "res": "\\frac{x^{n+1}}{n+1} + C",
+     "note": {
+      "ar": "بشرط $n \\neq -1$",
+      "en": "For $n \\neq -1$"
+     },
+     "try": "x^2"
+    },
+    {
+     "fn": "\\int \\frac{1}{x}\\,dx",
+     "res": "\\ln|x| + C",
+     "note": {
+      "ar": "الحالة الخاصة لـ $n = -1$",
+      "en": "Special case $n = -1$"
+     },
+     "try": "1/(x+3)"
+    },
+    {
+     "fn": "\\int e^{kx}\\,dx",
+     "res": "\\frac{e^{kx}}{k} + C",
+     "note": {
+      "ar": "نقسم على معامل $x$",
+      "en": "Divide by $k$"
+     },
+     "try": "exp(0.5*x)"
+    },
+    {
+     "fn": "\\int \\sin(kx)\\,dx",
+     "res": "-\\frac{\\cos(kx)}{k} + C",
+     "note": {
+      "ar": "تذكر الإشارة السالبة!",
+      "en": "Negative cosine"
+     },
+     "try": "sin(x)"
+    },
+    {
+     "fn": "\\int \\cos(kx)\\,dx",
+     "res": "\\frac{\\sin(kx)}{k} + C",
+     "note": {
+      "ar": "موجبة بدون سالب",
+      "en": "Positive sine"
+     },
+     "try": "cos(x)"
+    },
+    {
+     "fn": "\\int \\frac{1}{1+x^2}\\,dx",
+     "res": "\\tan^{-1}(x) + C",
+     "note": {
+      "ar": "من أشهر تكاملات الامتحانات",
+      "en": "Classic inverse tangent"
+     },
+     "try": "1/(1+x^2)"
+    },
+    {
+     "fn": "\\int \\frac{f'(x)}{f(x)}\\,dx",
+     "res": "\\ln|f(x)| + C",
+     "note": {
+      "ar": "البسط مشتقة المقام",
+      "en": "Logarithmic form"
+     },
+     "try": "2*x/(x^2+1)"
+    }
+   ]
+  },
+  {
+   "title": {
+    "ar": "المتطابقات",
+    "en": "Identities"
+   },
+   "rows": [
+    {
+     "fn": "\\sin^2 x + \\cos^2 x",
+     "res": "1",
+     "note": {
+      "ar": "المتطابقة المثلثية الأم",
+      "en": "Pythagorean identity"
+     },
+     "try": "sin(x)^2 + cos(x)^2"
+    },
+    {
+     "fn": "\\sin(2x)",
+     "res": "2\\sin x \\cos x",
+     "note": {
+      "ar": "ضعف الزاوية للجيب",
+      "en": "Double angle sine"
+     },
+     "try": "sin(2*x)"
+    },
+    {
+     "fn": "\\cos^2 x",
+     "res": "\\frac{1 + \\cos(2x)}{2}",
+     "note": {
+      "ar": "أساسية في تكامل $\\cos^2 x$",
+      "en": "Key for integrating $\\cos^2 x$"
+     },
+     "try": "cos(x)^2"
+    },
+    {
+     "fn": "\\sin^2 x",
+     "res": "\\frac{1 - \\cos(2x)}{2}",
+     "note": {
+      "ar": "أساسية في تكامل $\\sin^2 x$",
+      "en": "Key for integrating $\\sin^2 x$"
+     },
+     "try": "sin(x)^2"
+    },
+    {
+     "fn": "\\cosh^2 x - \\sinh^2 x",
+     "res": "1",
+     "note": {
+      "ar": "المتطابقة الزائدية الأساسية",
+      "en": "Hyperbolic identity"
+     },
+     "try": "cosh(x)"
+    },
+    {
+     "fn": "\\sinh(x)",
+     "res": "\\frac{e^x - e^{-x}}{2}",
+     "note": {
+      "ar": "دالة فردية زائدية",
+      "en": "Odd hyperbolic sine"
+     },
+     "try": "sinh(x)"
+    }
+   ]
+  }
+ ]
+}
