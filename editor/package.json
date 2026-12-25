@@ -1,0 +1,7 @@
+{
+  "name": "nafisa",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": { "build": "node prepare.mjs && tauri build" },
+  "devDependencies": { "@tauri-apps/cli": "2.12.6" }
+}
